@@ -1,0 +1,3 @@
+﻿species,class_label,filename,relative_path,strict_error,recovery_error
+Lychee,Healthy_Leaves,L3351.jpg,Lychee\Healthy_Leaves\L3351.jpg,UnidentifiedImageError: cannot identify image file 'D:\\Research\\All_Fruits\\Lychee\\Healthy_Leaves\\L3351.jpg',UnidentifiedImageError: cannot identify image file 'D:\\Research\\All_Fruits\\Lychee\\Healthy_Leaves\\L3351.jpg'
+Lychee,Inspact_Damage,L 1432.jpg,Lychee\Inspact_Damage\L 1432.jpg,UnidentifiedImageError: cannot identify image file 'D:\\Research\\All_Fruits\\Lychee\\Inspact_Damage\\L 1432.jpg',UnidentifiedImageError: cannot identify image file 'D:\\Research\\All_Fruits\\Lychee\\Inspact_Damage\\L 1432.jpg'

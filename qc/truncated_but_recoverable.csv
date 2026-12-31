@@ -1,0 +1,1086 @@
+﻿species,class_label,filename,relative_path,strict_error
+Jackfruits,Whitefly_Infestation,Jackfruit1797.jpg,Jackfruits\Whitefly_Infestation\Jackfruit1797.jpg,OSError: broken data stream when reading image file
+Jackfruits,Whitefly_Infestation,Jackfruit1804.jpg,Jackfruits\Whitefly_Infestation\Jackfruit1804.jpg,OSError: broken data stream when reading image file
+Jackfruits,Whitefly_Infestation,Jackfruit1828.jpg,Jackfruits\Whitefly_Infestation\Jackfruit1828.jpg,OSError: broken data stream when reading image file
+Jackfruits,Whitefly_Infestation,Jackfruit1975.jpg,Jackfruits\Whitefly_Infestation\Jackfruit1975.jpg,OSError: broken data stream when reading image file
+Jackfruits,Whitefly_Infestation,Jackfruit1995.jpg,Jackfruits\Whitefly_Infestation\Jackfruit1995.jpg,OSError: broken data stream when reading image file
+Jackfruits,Whitefly_Infestation,Jackfruit1996.jpg,Jackfruits\Whitefly_Infestation\Jackfruit1996.jpg,OSError: broken data stream when reading image file
+Jackfruits,Whitefly_Infestation,Jackfruit933.jpg,Jackfruits\Whitefly_Infestation\Jackfruit933.jpg,OSError: broken data stream when reading image file
+Jackfruits,Whitefly_Infestation,Jackfruit934.jpg,Jackfruits\Whitefly_Infestation\Jackfruit934.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 1119.jpg,Lychee\Anthracnose\L 1119.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 1120.jpg,Lychee\Anthracnose\L 1120.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 1410.jpg,Lychee\Anthracnose\L 1410.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2079.jpg,Lychee\Anthracnose\L 2079.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2080.jpg,Lychee\Anthracnose\L 2080.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2081.jpg,Lychee\Anthracnose\L 2081.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2087.jpg,Lychee\Anthracnose\L 2087.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2228.jpg,Lychee\Anthracnose\L 2228.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2262.jpg,Lychee\Anthracnose\L 2262.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2263.jpg,Lychee\Anthracnose\L 2263.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2264.jpg,Lychee\Anthracnose\L 2264.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2265.jpg,Lychee\Anthracnose\L 2265.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2266.jpg,Lychee\Anthracnose\L 2266.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2642.jpg,Lychee\Anthracnose\L 2642.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2643.jpg,Lychee\Anthracnose\L 2643.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2644.jpg,Lychee\Anthracnose\L 2644.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2719.jpg,Lychee\Anthracnose\L 2719.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2720.jpg,Lychee\Anthracnose\L 2720.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2721.jpg,Lychee\Anthracnose\L 2721.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 2722.jpg,Lychee\Anthracnose\L 2722.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 298.jpg,Lychee\Anthracnose\L 298.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 309.jpg,Lychee\Anthracnose\L 309.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 3209.jpg,Lychee\Anthracnose\L 3209.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 973.jpg,Lychee\Anthracnose\L 973.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 974.jpg,Lychee\Anthracnose\L 974.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L 975.jpg,Lychee\Anthracnose\L 975.jpg,OSError: broken data stream when reading image file
+Lychee,Anthracnose,L3736.jpg,Lychee\Anthracnose\L3736.jpg,OSError: broken data stream when reading image file
+Lychee,Dieback,L 2366.jpg,Lychee\Dieback\L 2366.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 133.jpg,Lychee\Healthy_Leaves\L 133.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 1744.jpg,Lychee\Healthy_Leaves\L 1744.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2051.jpg,Lychee\Healthy_Leaves\L 2051.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2052.jpg,Lychee\Healthy_Leaves\L 2052.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2053.jpg,Lychee\Healthy_Leaves\L 2053.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2078.jpg,Lychee\Healthy_Leaves\L 2078.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2085.jpg,Lychee\Healthy_Leaves\L 2085.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2204.jpg,Lychee\Healthy_Leaves\L 2204.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2209.jpg,Lychee\Healthy_Leaves\L 2209.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2210.jpg,Lychee\Healthy_Leaves\L 2210.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2229.jpg,Lychee\Healthy_Leaves\L 2229.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2268.jpg,Lychee\Healthy_Leaves\L 2268.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2269.jpg,Lychee\Healthy_Leaves\L 2269.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2436.jpg,Lychee\Healthy_Leaves\L 2436.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2437.jpg,Lychee\Healthy_Leaves\L 2437.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 2438.jpg,Lychee\Healthy_Leaves\L 2438.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 3234.jpg,Lychee\Healthy_Leaves\L 3234.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 651.jpg,Lychee\Healthy_Leaves\L 651.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 652.jpg,Lychee\Healthy_Leaves\L 652.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 678.jpg,Lychee\Healthy_Leaves\L 678.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 690.jpg,Lychee\Healthy_Leaves\L 690.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 739.jpg,Lychee\Healthy_Leaves\L 739.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L 909.jpg,Lychee\Healthy_Leaves\L 909.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L3051.jpg,Lychee\Healthy_Leaves\L3051.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L3398.jpg,Lychee\Healthy_Leaves\L3398.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L3400.jpg,Lychee\Healthy_Leaves\L3400.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L3401.jpg,Lychee\Healthy_Leaves\L3401.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L3712.jpg,Lychee\Healthy_Leaves\L3712.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L3713.jpg,Lychee\Healthy_Leaves\L3713.jpg,OSError: broken data stream when reading image file
+Lychee,Healthy_Leaves,L3734.jpg,Lychee\Healthy_Leaves\L3734.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1068.jpg,Lychee\Inspact_Damage\L 1068.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1069.jpg,Lychee\Inspact_Damage\L 1069.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1070.jpg,Lychee\Inspact_Damage\L 1070.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1105.jpg,Lychee\Inspact_Damage\L 1105.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1136.jpg,Lychee\Inspact_Damage\L 1136.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1137.jpg,Lychee\Inspact_Damage\L 1137.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1158.jpg,Lychee\Inspact_Damage\L 1158.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1267.jpg,Lychee\Inspact_Damage\L 1267.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1271.jpg,Lychee\Inspact_Damage\L 1271.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1278.jpg,Lychee\Inspact_Damage\L 1278.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 132.jpg,Lychee\Inspact_Damage\L 132.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1338.jpg,Lychee\Inspact_Damage\L 1338.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1377.jpg,Lychee\Inspact_Damage\L 1377.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1390.jpg,Lychee\Inspact_Damage\L 1390.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1391.jpg,Lychee\Inspact_Damage\L 1391.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1393.jpg,Lychee\Inspact_Damage\L 1393.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1395.jpg,Lychee\Inspact_Damage\L 1395.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1396.jpg,Lychee\Inspact_Damage\L 1396.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1401.jpg,Lychee\Inspact_Damage\L 1401.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 142.jpg,Lychee\Inspact_Damage\L 142.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1431.jpg,Lychee\Inspact_Damage\L 1431.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1464.jpg,Lychee\Inspact_Damage\L 1464.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1489.jpg,Lychee\Inspact_Damage\L 1489.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1490.jpg,Lychee\Inspact_Damage\L 1490.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1491.jpg,Lychee\Inspact_Damage\L 1491.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1531.jpg,Lychee\Inspact_Damage\L 1531.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1532.jpg,Lychee\Inspact_Damage\L 1532.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1547.jpg,Lychee\Inspact_Damage\L 1547.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1548.jpg,Lychee\Inspact_Damage\L 1548.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1549.jpg,Lychee\Inspact_Damage\L 1549.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1550.jpg,Lychee\Inspact_Damage\L 1550.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1562.jpg,Lychee\Inspact_Damage\L 1562.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1563.jpg,Lychee\Inspact_Damage\L 1563.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1564.jpg,Lychee\Inspact_Damage\L 1564.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1565.jpg,Lychee\Inspact_Damage\L 1565.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1830.jpg,Lychee\Inspact_Damage\L 1830.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 1869.jpg,Lychee\Inspact_Damage\L 1869.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2200.jpg,Lychee\Inspact_Damage\L 2200.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2201.jpg,Lychee\Inspact_Damage\L 2201.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2202.jpg,Lychee\Inspact_Damage\L 2202.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 221.jpg,Lychee\Inspact_Damage\L 221.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2233.jpg,Lychee\Inspact_Damage\L 2233.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2234.jpg,Lychee\Inspact_Damage\L 2234.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2270.jpg,Lychee\Inspact_Damage\L 2270.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2273.jpg,Lychee\Inspact_Damage\L 2273.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2695.jpg,Lychee\Inspact_Damage\L 2695.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2696.jpg,Lychee\Inspact_Damage\L 2696.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 2697.jpg,Lychee\Inspact_Damage\L 2697.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3076.jpg,Lychee\Inspact_Damage\L 3076.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3100.jpg,Lychee\Inspact_Damage\L 3100.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3101.jpg,Lychee\Inspact_Damage\L 3101.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3144.jpg,Lychee\Inspact_Damage\L 3144.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3145.jpg,Lychee\Inspact_Damage\L 3145.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3146.jpg,Lychee\Inspact_Damage\L 3146.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3151.jpg,Lychee\Inspact_Damage\L 3151.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3152.jpg,Lychee\Inspact_Damage\L 3152.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3176.jpg,Lychee\Inspact_Damage\L 3176.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3177.jpg,Lychee\Inspact_Damage\L 3177.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3178.jpg,Lychee\Inspact_Damage\L 3178.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3179.jpg,Lychee\Inspact_Damage\L 3179.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3180.jpg,Lychee\Inspact_Damage\L 3180.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3184.jpg,Lychee\Inspact_Damage\L 3184.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3185.jpg,Lychee\Inspact_Damage\L 3185.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3186.jpg,Lychee\Inspact_Damage\L 3186.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3261.jpg,Lychee\Inspact_Damage\L 3261.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3262.jpg,Lychee\Inspact_Damage\L 3262.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3263.jpg,Lychee\Inspact_Damage\L 3263.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3334.jpg,Lychee\Inspact_Damage\L 3334.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3335.jpg,Lychee\Inspact_Damage\L 3335.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3336.jpg,Lychee\Inspact_Damage\L 3336.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3381.jpg,Lychee\Inspact_Damage\L 3381.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3383.jpg,Lychee\Inspact_Damage\L 3383.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3404.jpg,Lychee\Inspact_Damage\L 3404.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3405.jpg,Lychee\Inspact_Damage\L 3405.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3406.jpg,Lychee\Inspact_Damage\L 3406.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 3407.jpg,Lychee\Inspact_Damage\L 3407.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 387.jpg,Lychee\Inspact_Damage\L 387.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 420.jpg,Lychee\Inspact_Damage\L 420.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 446.jpg,Lychee\Inspact_Damage\L 446.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 452.jpg,Lychee\Inspact_Damage\L 452.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 872.jpg,Lychee\Inspact_Damage\L 872.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 882.jpg,Lychee\Inspact_Damage\L 882.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 883.jpg,Lychee\Inspact_Damage\L 883.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 895.jpg,Lychee\Inspact_Damage\L 895.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 899.jpg,Lychee\Inspact_Damage\L 899.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 903.jpg,Lychee\Inspact_Damage\L 903.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 904.jpg,Lychee\Inspact_Damage\L 904.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 907.jpg,Lychee\Inspact_Damage\L 907.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 908.jpg,Lychee\Inspact_Damage\L 908.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 918.jpg,Lychee\Inspact_Damage\L 918.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 919.jpg,Lychee\Inspact_Damage\L 919.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 920.jpg,Lychee\Inspact_Damage\L 920.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 950.jpg,Lychee\Inspact_Damage\L 950.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 951.jpg,Lychee\Inspact_Damage\L 951.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 954.jpg,Lychee\Inspact_Damage\L 954.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 959.jpg,Lychee\Inspact_Damage\L 959.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 981.jpg,Lychee\Inspact_Damage\L 981.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L 982.jpg,Lychee\Inspact_Damage\L 982.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L3340.jpg,Lychee\Inspact_Damage\L3340.jpg,OSError: broken data stream when reading image file
+Lychee,Inspact_Damage,L3341.jpg,Lychee\Inspact_Damage\L3341.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Blight,L 341.jpg,Lychee\Leaf_Blight\L 341.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1404.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1404.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1414.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1414.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1416.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1416.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1417.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1417.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1423.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1423.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1525.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1525.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1533.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1533.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 1803.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 1803.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2044.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2044.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2045.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2045.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2046.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2046.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2047.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2047.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2341.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2341.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2342.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2342.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2343.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2343.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2375.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2375.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2377.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2377.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 248.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 248.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 250.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 250.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 255.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 255.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 256.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 256.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2613.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2613.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2614.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2614.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2615.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2615.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 278.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 278.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2916.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2916.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 2917.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 2917.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 3155.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 3155.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 3156.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 3156.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 3157.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 3157.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 325.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 325.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 326.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 326.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 327.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 327.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 328.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 328.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 330.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 330.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 331.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 331.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 3340.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 3340.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 3341.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 3341.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 3342.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 3342.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 336.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 336.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 673.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 673.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 924.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 924.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 925.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 925.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L 929.jpg,Lychee\Leaf_Curl&Erinose_Mite\L 929.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3303.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3303.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3304.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3304.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3305.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3305.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3306.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3306.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3307.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3307.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3308.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3308.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3309.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3309.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3310.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3310.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Curl&Erinose_Mite,L3725.jpg,Lychee\Leaf_Curl&Erinose_Mite\L3725.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 1061.jpg,Lychee\Leaf_Spot\L 1061.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 1063.jpg,Lychee\Leaf_Spot\L 1063.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 1123.jpg,Lychee\Leaf_Spot\L 1123.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 1124.jpg,Lychee\Leaf_Spot\L 1124.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 1284.jpg,Lychee\Leaf_Spot\L 1284.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2048.jpg,Lychee\Leaf_Spot\L 2048.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2049.jpg,Lychee\Leaf_Spot\L 2049.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2050.jpg,Lychee\Leaf_Spot\L 2050.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2088.jpg,Lychee\Leaf_Spot\L 2088.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2089.jpg,Lychee\Leaf_Spot\L 2089.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2090.jpg,Lychee\Leaf_Spot\L 2090.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2381.jpg,Lychee\Leaf_Spot\L 2381.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2383.jpg,Lychee\Leaf_Spot\L 2383.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2654.jpg,Lychee\Leaf_Spot\L 2654.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2655.jpg,Lychee\Leaf_Spot\L 2655.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2656.jpg,Lychee\Leaf_Spot\L 2656.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2662.jpg,Lychee\Leaf_Spot\L 2662.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2933.jpg,Lychee\Leaf_Spot\L 2933.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2934.jpg,Lychee\Leaf_Spot\L 2934.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2935.jpg,Lychee\Leaf_Spot\L 2935.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 2937.jpg,Lychee\Leaf_Spot\L 2937.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 300.jpg,Lychee\Leaf_Spot\L 300.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 301.jpg,Lychee\Leaf_Spot\L 301.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 302.jpg,Lychee\Leaf_Spot\L 302.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 3161.jpg,Lychee\Leaf_Spot\L 3161.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 3162.jpg,Lychee\Leaf_Spot\L 3162.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 3163.jpg,Lychee\Leaf_Spot\L 3163.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 342.jpg,Lychee\Leaf_Spot\L 342.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 360.jpg,Lychee\Leaf_Spot\L 360.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 361.jpg,Lychee\Leaf_Spot\L 361.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 505.jpg,Lychee\Leaf_Spot\L 505.jpg,OSError: broken data stream when reading image file
+Lychee,Leaf_Spot,L 536.jpg,Lychee\Leaf_Spot\L 536.jpg,OSError: broken data stream when reading image file
+Lychee,Red_Rust,L 1721.jpg,Lychee\Red_Rust\L 1721.jpg,OSError: broken data stream when reading image file
+Lychee,Red_Rust,L 1722.jpg,Lychee\Red_Rust\L 1722.jpg,OSError: broken data stream when reading image file
+Lychee,Red_Rust,L 1734.jpg,Lychee\Red_Rust\L 1734.jpg,OSError: broken data stream when reading image file
+Lychee,Red_Rust,L 2731.jpg,Lychee\Red_Rust\L 2731.jpg,OSError: broken data stream when reading image file
+Lychee,Red_Rust,L 513.jpg,Lychee\Red_Rust\L 513.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 121.jpg,Lychee\Sooty_Mold\L 121.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 3265.jpg,Lychee\Sooty_Mold\L 3265.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 3266.jpg,Lychee\Sooty_Mold\L 3266.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 3267.jpg,Lychee\Sooty_Mold\L 3267.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 3417.jpg,Lychee\Sooty_Mold\L 3417.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 3418.jpg,Lychee\Sooty_Mold\L 3418.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 3420.jpg,Lychee\Sooty_Mold\L 3420.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L 3422.jpg,Lychee\Sooty_Mold\L 3422.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3048.jpg,Lychee\Sooty_Mold\L3048.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3059.jpg,Lychee\Sooty_Mold\L3059.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3268.jpg,Lychee\Sooty_Mold\L3268.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3269.jpg,Lychee\Sooty_Mold\L3269.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3270.jpg,Lychee\Sooty_Mold\L3270.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3271.jpg,Lychee\Sooty_Mold\L3271.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3275.jpg,Lychee\Sooty_Mold\L3275.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3276.jpg,Lychee\Sooty_Mold\L3276.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3292.jpg,Lychee\Sooty_Mold\L3292.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3293.jpg,Lychee\Sooty_Mold\L3293.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3294.jpg,Lychee\Sooty_Mold\L3294.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3350.jpg,Lychee\Sooty_Mold\L3350.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3352.jpg,Lychee\Sooty_Mold\L3352.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3354.jpg,Lychee\Sooty_Mold\L3354.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3355.jpg,Lychee\Sooty_Mold\L3355.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3356.jpg,Lychee\Sooty_Mold\L3356.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3822.jpg,Lychee\Sooty_Mold\L3822.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3823.jpg,Lychee\Sooty_Mold\L3823.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3824.jpg,Lychee\Sooty_Mold\L3824.jpg,OSError: broken data stream when reading image file
+Lychee,Sooty_Mold,L3825.jpg,Lychee\Sooty_Mold\L3825.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M 7510.jpg,Mango\Anthracnose\M 7510.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M 7512.jpg,Mango\Anthracnose\M 7512.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M 7513.jpg,Mango\Anthracnose\M 7513.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M 7613.jpg,Mango\Anthracnose\M 7613.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M 7614.jpg,Mango\Anthracnose\M 7614.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M 7915.jpg,Mango\Anthracnose\M 7915.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M 7916.jpg,Mango\Anthracnose\M 7916.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1108.jpg,Mango\Anthracnose\M1108.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M111.jpg,Mango\Anthracnose\M111.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1110.jpg,Mango\Anthracnose\M1110.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1112.jpg,Mango\Anthracnose\M1112.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1114.jpg,Mango\Anthracnose\M1114.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1116.jpg,Mango\Anthracnose\M1116.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1119.jpg,Mango\Anthracnose\M1119.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1127.jpg,Mango\Anthracnose\M1127.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1132.jpg,Mango\Anthracnose\M1132.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1133.jpg,Mango\Anthracnose\M1133.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1134.jpg,Mango\Anthracnose\M1134.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1148.jpg,Mango\Anthracnose\M1148.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1149.jpg,Mango\Anthracnose\M1149.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1150.jpg,Mango\Anthracnose\M1150.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1152.jpg,Mango\Anthracnose\M1152.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1153.jpg,Mango\Anthracnose\M1153.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M116.jpg,Mango\Anthracnose\M116.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M117.jpg,Mango\Anthracnose\M117.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M127.jpg,Mango\Anthracnose\M127.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M128.jpg,Mango\Anthracnose\M128.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M129.jpg,Mango\Anthracnose\M129.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1293.jpg,Mango\Anthracnose\M1293.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M131.jpg,Mango\Anthracnose\M131.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1334.jpg,Mango\Anthracnose\M1334.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M134.jpg,Mango\Anthracnose\M134.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M135.jpg,Mango\Anthracnose\M135.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M137.jpg,Mango\Anthracnose\M137.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M138.jpg,Mango\Anthracnose\M138.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M139.jpg,Mango\Anthracnose\M139.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M143.jpg,Mango\Anthracnose\M143.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M144.jpg,Mango\Anthracnose\M144.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M145.jpg,Mango\Anthracnose\M145.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M146.jpg,Mango\Anthracnose\M146.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M147.jpg,Mango\Anthracnose\M147.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M148.jpg,Mango\Anthracnose\M148.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M149.jpg,Mango\Anthracnose\M149.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1553.jpg,Mango\Anthracnose\M1553.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M157.jpg,Mango\Anthracnose\M157.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M16.jpg,Mango\Anthracnose\M16.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M162.jpg,Mango\Anthracnose\M162.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M163.jpg,Mango\Anthracnose\M163.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M165.jpg,Mango\Anthracnose\M165.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M166.jpg,Mango\Anthracnose\M166.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M168.jpg,Mango\Anthracnose\M168.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1750.jpg,Mango\Anthracnose\M1750.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1751.jpg,Mango\Anthracnose\M1751.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M177.jpg,Mango\Anthracnose\M177.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M178.jpg,Mango\Anthracnose\M178.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M184.jpg,Mango\Anthracnose\M184.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M1857.jpg,Mango\Anthracnose\M1857.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M187.jpg,Mango\Anthracnose\M187.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M192.jpg,Mango\Anthracnose\M192.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M2027.jpg,Mango\Anthracnose\M2027.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M2105.jpg,Mango\Anthracnose\M2105.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M216.jpg,Mango\Anthracnose\M216.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M217.jpg,Mango\Anthracnose\M217.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M22.jpg,Mango\Anthracnose\M22.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M229.jpg,Mango\Anthracnose\M229.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M232.jpg,Mango\Anthracnose\M232.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M235.jpg,Mango\Anthracnose\M235.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M239.jpg,Mango\Anthracnose\M239.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M24.jpg,Mango\Anthracnose\M24.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M241.jpg,Mango\Anthracnose\M241.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M243.jpg,Mango\Anthracnose\M243.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M244.jpg,Mango\Anthracnose\M244.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M245.jpg,Mango\Anthracnose\M245.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M250.jpg,Mango\Anthracnose\M250.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M258.jpg,Mango\Anthracnose\M258.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M2638.jpg,Mango\Anthracnose\M2638.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M2652.jpg,Mango\Anthracnose\M2652.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M2653.jpg,Mango\Anthracnose\M2653.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M2654.jpg,Mango\Anthracnose\M2654.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M267.jpg,Mango\Anthracnose\M267.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M2697.jpg,Mango\Anthracnose\M2697.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M274.jpg,Mango\Anthracnose\M274.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M280.jpg,Mango\Anthracnose\M280.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M283.jpg,Mango\Anthracnose\M283.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M292.jpg,Mango\Anthracnose\M292.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M293.jpg,Mango\Anthracnose\M293.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M296.jpg,Mango\Anthracnose\M296.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M327.jpg,Mango\Anthracnose\M327.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M385.jpg,Mango\Anthracnose\M385.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4344.jpg,Mango\Anthracnose\M4344.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4345.jpg,Mango\Anthracnose\M4345.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4346.jpg,Mango\Anthracnose\M4346.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4351.jpg,Mango\Anthracnose\M4351.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4357.jpg,Mango\Anthracnose\M4357.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4358.jpg,Mango\Anthracnose\M4358.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4359.jpg,Mango\Anthracnose\M4359.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4360.jpg,Mango\Anthracnose\M4360.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4361.jpg,Mango\Anthracnose\M4361.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4367.jpg,Mango\Anthracnose\M4367.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4368.jpg,Mango\Anthracnose\M4368.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4370.jpg,Mango\Anthracnose\M4370.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4374.jpg,Mango\Anthracnose\M4374.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4375.jpg,Mango\Anthracnose\M4375.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4377.jpg,Mango\Anthracnose\M4377.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4380.jpg,Mango\Anthracnose\M4380.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4384.jpg,Mango\Anthracnose\M4384.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4389.jpg,Mango\Anthracnose\M4389.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4398.jpg,Mango\Anthracnose\M4398.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4399.jpg,Mango\Anthracnose\M4399.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M440.jpg,Mango\Anthracnose\M440.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4402.jpg,Mango\Anthracnose\M4402.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4414.jpg,Mango\Anthracnose\M4414.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4415.jpg,Mango\Anthracnose\M4415.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4416.jpg,Mango\Anthracnose\M4416.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4417.jpg,Mango\Anthracnose\M4417.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4418.jpg,Mango\Anthracnose\M4418.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4419.jpg,Mango\Anthracnose\M4419.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4420.jpg,Mango\Anthracnose\M4420.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4421.jpg,Mango\Anthracnose\M4421.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4422.jpg,Mango\Anthracnose\M4422.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4424.jpg,Mango\Anthracnose\M4424.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4425.jpg,Mango\Anthracnose\M4425.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4428.jpg,Mango\Anthracnose\M4428.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4429.jpg,Mango\Anthracnose\M4429.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4430.jpg,Mango\Anthracnose\M4430.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4431.jpg,Mango\Anthracnose\M4431.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4434.jpg,Mango\Anthracnose\M4434.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4435.jpg,Mango\Anthracnose\M4435.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4436.jpg,Mango\Anthracnose\M4436.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4437.jpg,Mango\Anthracnose\M4437.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4439.jpg,Mango\Anthracnose\M4439.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M444.jpg,Mango\Anthracnose\M444.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4440.jpg,Mango\Anthracnose\M4440.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4443.jpg,Mango\Anthracnose\M4443.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4444.jpg,Mango\Anthracnose\M4444.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4446.jpg,Mango\Anthracnose\M4446.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4447.jpg,Mango\Anthracnose\M4447.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4451.jpg,Mango\Anthracnose\M4451.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4452.jpg,Mango\Anthracnose\M4452.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4456.jpg,Mango\Anthracnose\M4456.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4458.jpg,Mango\Anthracnose\M4458.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4459.jpg,Mango\Anthracnose\M4459.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M446.jpg,Mango\Anthracnose\M446.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4460.jpg,Mango\Anthracnose\M4460.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4463.jpg,Mango\Anthracnose\M4463.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4465.jpg,Mango\Anthracnose\M4465.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4470.jpg,Mango\Anthracnose\M4470.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4476.jpg,Mango\Anthracnose\M4476.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4670.jpg,Mango\Anthracnose\M4670.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4671.jpg,Mango\Anthracnose\M4671.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4672.jpg,Mango\Anthracnose\M4672.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4675.jpg,Mango\Anthracnose\M4675.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4681.jpg,Mango\Anthracnose\M4681.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4687.jpg,Mango\Anthracnose\M4687.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4688.jpg,Mango\Anthracnose\M4688.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4689.jpg,Mango\Anthracnose\M4689.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4690.jpg,Mango\Anthracnose\M4690.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4691.jpg,Mango\Anthracnose\M4691.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4693.jpg,Mango\Anthracnose\M4693.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4717.jpg,Mango\Anthracnose\M4717.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4718.jpg,Mango\Anthracnose\M4718.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M472.jpg,Mango\Anthracnose\M472.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4721.jpg,Mango\Anthracnose\M4721.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4725.jpg,Mango\Anthracnose\M4725.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4729.jpg,Mango\Anthracnose\M4729.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4730.jpg,Mango\Anthracnose\M4730.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4732.jpg,Mango\Anthracnose\M4732.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4734.jpg,Mango\Anthracnose\M4734.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4735.jpg,Mango\Anthracnose\M4735.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4739.jpg,Mango\Anthracnose\M4739.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4746.jpg,Mango\Anthracnose\M4746.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4747.jpg,Mango\Anthracnose\M4747.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4748.jpg,Mango\Anthracnose\M4748.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4749.jpg,Mango\Anthracnose\M4749.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M475.jpg,Mango\Anthracnose\M475.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4750.jpg,Mango\Anthracnose\M4750.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4752.jpg,Mango\Anthracnose\M4752.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4757.jpg,Mango\Anthracnose\M4757.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4767.jpg,Mango\Anthracnose\M4767.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4768.jpg,Mango\Anthracnose\M4768.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4777.jpg,Mango\Anthracnose\M4777.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4779.jpg,Mango\Anthracnose\M4779.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4803.jpg,Mango\Anthracnose\M4803.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4804.jpg,Mango\Anthracnose\M4804.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4805.jpg,Mango\Anthracnose\M4805.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4807.jpg,Mango\Anthracnose\M4807.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4808.jpg,Mango\Anthracnose\M4808.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4809.jpg,Mango\Anthracnose\M4809.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4810.jpg,Mango\Anthracnose\M4810.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4846.jpg,Mango\Anthracnose\M4846.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4848.jpg,Mango\Anthracnose\M4848.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4849.jpg,Mango\Anthracnose\M4849.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4864.jpg,Mango\Anthracnose\M4864.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4865.jpg,Mango\Anthracnose\M4865.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4866.jpg,Mango\Anthracnose\M4866.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M4869.jpg,Mango\Anthracnose\M4869.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M535.jpg,Mango\Anthracnose\M535.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M536.jpg,Mango\Anthracnose\M536.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5363.jpg,Mango\Anthracnose\M5363.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5364.jpg,Mango\Anthracnose\M5364.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5367.jpg,Mango\Anthracnose\M5367.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5368.jpg,Mango\Anthracnose\M5368.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5376.jpg,Mango\Anthracnose\M5376.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5377.jpg,Mango\Anthracnose\M5377.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5400.jpg,Mango\Anthracnose\M5400.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5405.jpg,Mango\Anthracnose\M5405.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5415.jpg,Mango\Anthracnose\M5415.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5416.jpg,Mango\Anthracnose\M5416.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5417.jpg,Mango\Anthracnose\M5417.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5419.jpg,Mango\Anthracnose\M5419.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5423.jpg,Mango\Anthracnose\M5423.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5424.jpg,Mango\Anthracnose\M5424.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5426.jpg,Mango\Anthracnose\M5426.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5428.jpg,Mango\Anthracnose\M5428.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5434.jpg,Mango\Anthracnose\M5434.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5435.jpg,Mango\Anthracnose\M5435.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5436.jpg,Mango\Anthracnose\M5436.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5437.jpg,Mango\Anthracnose\M5437.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5438.jpg,Mango\Anthracnose\M5438.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5439.jpg,Mango\Anthracnose\M5439.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5440.jpg,Mango\Anthracnose\M5440.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5441.jpg,Mango\Anthracnose\M5441.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5442.jpg,Mango\Anthracnose\M5442.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5446.jpg,Mango\Anthracnose\M5446.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5448.jpg,Mango\Anthracnose\M5448.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5449.jpg,Mango\Anthracnose\M5449.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5450.jpg,Mango\Anthracnose\M5450.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5452.jpg,Mango\Anthracnose\M5452.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5453.jpg,Mango\Anthracnose\M5453.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5473.jpg,Mango\Anthracnose\M5473.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5478.jpg,Mango\Anthracnose\M5478.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5480.jpg,Mango\Anthracnose\M5480.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5482.jpg,Mango\Anthracnose\M5482.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M55.jpg,Mango\Anthracnose\M55.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5523.jpg,Mango\Anthracnose\M5523.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5525.jpg,Mango\Anthracnose\M5525.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5526.jpg,Mango\Anthracnose\M5526.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5527.jpg,Mango\Anthracnose\M5527.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5541.jpg,Mango\Anthracnose\M5541.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5542.jpg,Mango\Anthracnose\M5542.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5558.jpg,Mango\Anthracnose\M5558.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M563.jpg,Mango\Anthracnose\M563.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5631.jpg,Mango\Anthracnose\M5631.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M564.jpg,Mango\Anthracnose\M564.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M565.jpg,Mango\Anthracnose\M565.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5691.jpg,Mango\Anthracnose\M5691.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5692.jpg,Mango\Anthracnose\M5692.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M571.jpg,Mango\Anthracnose\M571.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M578.jpg,Mango\Anthracnose\M578.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M58.jpg,Mango\Anthracnose\M58.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5818.jpg,Mango\Anthracnose\M5818.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5820.jpg,Mango\Anthracnose\M5820.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5824.jpg,Mango\Anthracnose\M5824.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5825.jpg,Mango\Anthracnose\M5825.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5839.jpg,Mango\Anthracnose\M5839.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5852.jpg,Mango\Anthracnose\M5852.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5854.jpg,Mango\Anthracnose\M5854.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5856.jpg,Mango\Anthracnose\M5856.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5857.jpg,Mango\Anthracnose\M5857.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M586.jpg,Mango\Anthracnose\M586.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5860.jpg,Mango\Anthracnose\M5860.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M587.jpg,Mango\Anthracnose\M587.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5873.jpg,Mango\Anthracnose\M5873.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M588.jpg,Mango\Anthracnose\M588.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M589.jpg,Mango\Anthracnose\M589.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5891.jpg,Mango\Anthracnose\M5891.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5893.jpg,Mango\Anthracnose\M5893.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5897.jpg,Mango\Anthracnose\M5897.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M59.jpg,Mango\Anthracnose\M59.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M590.jpg,Mango\Anthracnose\M590.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5904.jpg,Mango\Anthracnose\M5904.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5914.jpg,Mango\Anthracnose\M5914.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5915.jpg,Mango\Anthracnose\M5915.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5917.jpg,Mango\Anthracnose\M5917.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5919.jpg,Mango\Anthracnose\M5919.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5935.jpg,Mango\Anthracnose\M5935.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5947.jpg,Mango\Anthracnose\M5947.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5961.jpg,Mango\Anthracnose\M5961.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5964.jpg,Mango\Anthracnose\M5964.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5965.jpg,Mango\Anthracnose\M5965.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M597.jpg,Mango\Anthracnose\M597.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5970.jpg,Mango\Anthracnose\M5970.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5971.jpg,Mango\Anthracnose\M5971.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5972.jpg,Mango\Anthracnose\M5972.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5973.jpg,Mango\Anthracnose\M5973.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5992.jpg,Mango\Anthracnose\M5992.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M5995.jpg,Mango\Anthracnose\M5995.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6.jpg,Mango\Anthracnose\M6.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M621.jpg,Mango\Anthracnose\M621.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6222.jpg,Mango\Anthracnose\M6222.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6223.jpg,Mango\Anthracnose\M6223.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6224.jpg,Mango\Anthracnose\M6224.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6225.jpg,Mango\Anthracnose\M6225.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M623.jpg,Mango\Anthracnose\M623.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6232.jpg,Mango\Anthracnose\M6232.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6235.jpg,Mango\Anthracnose\M6235.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6251.jpg,Mango\Anthracnose\M6251.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M626.jpg,Mango\Anthracnose\M626.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6274.jpg,Mango\Anthracnose\M6274.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M628.jpg,Mango\Anthracnose\M628.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6287.jpg,Mango\Anthracnose\M6287.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6289.jpg,Mango\Anthracnose\M6289.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6294.jpg,Mango\Anthracnose\M6294.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6298.jpg,Mango\Anthracnose\M6298.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6300.jpg,Mango\Anthracnose\M6300.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M631.jpg,Mango\Anthracnose\M631.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6319.jpg,Mango\Anthracnose\M6319.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M632.jpg,Mango\Anthracnose\M632.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6339.jpg,Mango\Anthracnose\M6339.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6345.jpg,Mango\Anthracnose\M6345.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6568.jpg,Mango\Anthracnose\M6568.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6569.jpg,Mango\Anthracnose\M6569.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6571.jpg,Mango\Anthracnose\M6571.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6572.jpg,Mango\Anthracnose\M6572.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6573.jpg,Mango\Anthracnose\M6573.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6599.jpg,Mango\Anthracnose\M6599.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6601.jpg,Mango\Anthracnose\M6601.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6603.jpg,Mango\Anthracnose\M6603.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6619.jpg,Mango\Anthracnose\M6619.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6621.jpg,Mango\Anthracnose\M6621.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6634.jpg,Mango\Anthracnose\M6634.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6648.jpg,Mango\Anthracnose\M6648.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6650.jpg,Mango\Anthracnose\M6650.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6654.jpg,Mango\Anthracnose\M6654.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6656.jpg,Mango\Anthracnose\M6656.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6659.jpg,Mango\Anthracnose\M6659.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6671.jpg,Mango\Anthracnose\M6671.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6674.jpg,Mango\Anthracnose\M6674.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M6679.jpg,Mango\Anthracnose\M6679.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M7078.jpg,Mango\Anthracnose\M7078.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M7079.jpg,Mango\Anthracnose\M7079.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M7165.jpg,Mango\Anthracnose\M7165.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M7166.jpg,Mango\Anthracnose\M7166.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M821.jpg,Mango\Anthracnose\M821.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M837.jpg,Mango\Anthracnose\M837.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M848.jpg,Mango\Anthracnose\M848.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M849.jpg,Mango\Anthracnose\M849.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M850.jpg,Mango\Anthracnose\M850.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M851.jpg,Mango\Anthracnose\M851.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M855.jpg,Mango\Anthracnose\M855.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M857.jpg,Mango\Anthracnose\M857.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M86.jpg,Mango\Anthracnose\M86.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M860.jpg,Mango\Anthracnose\M860.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M88.jpg,Mango\Anthracnose\M88.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M887.jpg,Mango\Anthracnose\M887.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M889.jpg,Mango\Anthracnose\M889.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M891.jpg,Mango\Anthracnose\M891.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M906.jpg,Mango\Anthracnose\M906.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M908.jpg,Mango\Anthracnose\M908.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M910.jpg,Mango\Anthracnose\M910.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M916.jpg,Mango\Anthracnose\M916.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M919.jpg,Mango\Anthracnose\M919.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M920.jpg,Mango\Anthracnose\M920.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M923.jpg,Mango\Anthracnose\M923.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M924.jpg,Mango\Anthracnose\M924.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M926.jpg,Mango\Anthracnose\M926.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M928.jpg,Mango\Anthracnose\M928.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M936.jpg,Mango\Anthracnose\M936.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M937.jpg,Mango\Anthracnose\M937.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M943.jpg,Mango\Anthracnose\M943.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M945.jpg,Mango\Anthracnose\M945.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M947.jpg,Mango\Anthracnose\M947.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M950.jpg,Mango\Anthracnose\M950.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M952.jpg,Mango\Anthracnose\M952.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M954.jpg,Mango\Anthracnose\M954.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M955.jpg,Mango\Anthracnose\M955.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M957.jpg,Mango\Anthracnose\M957.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M958.jpg,Mango\Anthracnose\M958.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M960.jpg,Mango\Anthracnose\M960.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M962.jpg,Mango\Anthracnose\M962.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M968.jpg,Mango\Anthracnose\M968.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M973.jpg,Mango\Anthracnose\M973.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M975.jpg,Mango\Anthracnose\M975.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M978.jpg,Mango\Anthracnose\M978.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M979.jpg,Mango\Anthracnose\M979.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M980.jpg,Mango\Anthracnose\M980.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M988.jpg,Mango\Anthracnose\M988.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,M990.jpg,Mango\Anthracnose\M990.jpg,OSError: broken data stream when reading image file
+Mango,Anthracnose,m215.jpg,Mango\Anthracnose\m215.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1008.jpg,Mango\Bacterial_Leaf_Spot\M1008.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1009.jpg,Mango\Bacterial_Leaf_Spot\M1009.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1010.jpg,Mango\Bacterial_Leaf_Spot\M1010.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1011.jpg,Mango\Bacterial_Leaf_Spot\M1011.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1023.jpg,Mango\Bacterial_Leaf_Spot\M1023.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1029.jpg,Mango\Bacterial_Leaf_Spot\M1029.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1053.jpg,Mango\Bacterial_Leaf_Spot\M1053.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1054.jpg,Mango\Bacterial_Leaf_Spot\M1054.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1056.jpg,Mango\Bacterial_Leaf_Spot\M1056.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1493.jpg,Mango\Bacterial_Leaf_Spot\M1493.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M158.jpg,Mango\Bacterial_Leaf_Spot\M158.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1718.jpg,Mango\Bacterial_Leaf_Spot\M1718.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M172.jpg,Mango\Bacterial_Leaf_Spot\M172.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1727.jpg,Mango\Bacterial_Leaf_Spot\M1727.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M175.jpg,Mango\Bacterial_Leaf_Spot\M175.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M19.jpg,Mango\Bacterial_Leaf_Spot\M19.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1965.jpg,Mango\Bacterial_Leaf_Spot\M1965.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1992.jpg,Mango\Bacterial_Leaf_Spot\M1992.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M1999.jpg,Mango\Bacterial_Leaf_Spot\M1999.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M26.jpg,Mango\Bacterial_Leaf_Spot\M26.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M4250.jpg,Mango\Bacterial_Leaf_Spot\M4250.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M4267.jpg,Mango\Bacterial_Leaf_Spot\M4267.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M4268.jpg,Mango\Bacterial_Leaf_Spot\M4268.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M4269.jpg,Mango\Bacterial_Leaf_Spot\M4269.jpg,OSError: broken data stream when reading image file
+Mango,Bacterial_Leaf_Spot,M4357.jpg,Mango\Bacterial_Leaf_Spot\M4357.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M1693 - Copy (2).jpg,Mango\Dieback\M1693 - Copy (2).jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M1693 - Copy - Copy.jpg,Mango\Dieback\M1693 - Copy - Copy.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M1693 - Copy.jpg,Mango\Dieback\M1693 - Copy.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M1693.jpg,Mango\Dieback\M1693.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M1771 - Copy.jpg,Mango\Dieback\M1771 - Copy.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M1771.jpg,Mango\Dieback\M1771.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M1780.jpg,Mango\Dieback\M1780.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M2087.jpg,Mango\Dieback\M2087.jpg,OSError: broken data stream when reading image file
+Mango,Dieback,M2829.jpg,Mango\Dieback\M2829.jpg,OSError: broken data stream when reading image file
+Mango,Fungal,M763.jpg,Mango\Fungal\M763.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M 7611.jpg,Mango\Healthy\M 7611.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M 7612.jpg,Mango\Healthy\M 7612.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M1155.jpg,Mango\Healthy\M1155.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2010.jpg,Mango\Healthy\M2010.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2013.jpg,Mango\Healthy\M2013.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2015.jpg,Mango\Healthy\M2015.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2016.jpg,Mango\Healthy\M2016.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2021.jpg,Mango\Healthy\M2021.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2059.jpg,Mango\Healthy\M2059.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2126.jpg,Mango\Healthy\M2126.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2127.jpg,Mango\Healthy\M2127.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2145.jpg,Mango\Healthy\M2145.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2633.jpg,Mango\Healthy\M2633.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2655.jpg,Mango\Healthy\M2655.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2681.jpg,Mango\Healthy\M2681.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2684.jpg,Mango\Healthy\M2684.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2686.jpg,Mango\Healthy\M2686.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2690.jpg,Mango\Healthy\M2690.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2693.jpg,Mango\Healthy\M2693.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2701.jpg,Mango\Healthy\M2701.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2715.jpg,Mango\Healthy\M2715.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2832.jpg,Mango\Healthy\M2832.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M2866.jpg,Mango\Healthy\M2866.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M4351.jpg,Mango\Healthy\M4351.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M489.jpg,Mango\Healthy\M489.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M690.jpg,Mango\Healthy\M690.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M6947.jpg,Mango\Healthy\M6947.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M737.jpg,Mango\Healthy\M737.jpg,OSError: broken data stream when reading image file
+Mango,Healthy,M742.jpg,Mango\Healthy\M742.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1168.jpg,Mango\Insect_Damage\M1168.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1234.jpg,Mango\Insect_Damage\M1234.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1250.jpg,Mango\Insect_Damage\M1250.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1251.jpg,Mango\Insect_Damage\M1251.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1279.jpg,Mango\Insect_Damage\M1279.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1535.jpg,Mango\Insect_Damage\M1535.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1567.jpg,Mango\Insect_Damage\M1567.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1568.jpg,Mango\Insect_Damage\M1568.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M170.jpg,Mango\Insect_Damage\M170.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M171.jpg,Mango\Insect_Damage\M171.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1711.jpg,Mango\Insect_Damage\M1711.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M183.jpg,Mango\Insect_Damage\M183.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1846.jpg,Mango\Insect_Damage\M1846.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1862.jpg,Mango\Insect_Damage\M1862.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1863.jpg,Mango\Insect_Damage\M1863.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M1961.jpg,Mango\Insect_Damage\M1961.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M197.jpg,Mango\Insect_Damage\M197.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M221.jpg,Mango\Insect_Damage\M221.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M225.jpg,Mango\Insect_Damage\M225.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M226.jpg,Mango\Insect_Damage\M226.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M247.jpg,Mango\Insect_Damage\M247.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M248.jpg,Mango\Insect_Damage\M248.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M2495.jpg,Mango\Insect_Damage\M2495.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M252.jpg,Mango\Insect_Damage\M252.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M256.jpg,Mango\Insect_Damage\M256.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M260.jpg,Mango\Insect_Damage\M260.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M261.jpg,Mango\Insect_Damage\M261.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M263.jpg,Mango\Insect_Damage\M263.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M265.jpg,Mango\Insect_Damage\M265.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M277.jpg,Mango\Insect_Damage\M277.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M278.jpg,Mango\Insect_Damage\M278.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M290.jpg,Mango\Insect_Damage\M290.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M311.jpg,Mango\Insect_Damage\M311.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M332.jpg,Mango\Insect_Damage\M332.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M339.jpg,Mango\Insect_Damage\M339.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M354.jpg,Mango\Insect_Damage\M354.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M368.jpg,Mango\Insect_Damage\M368.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M371.jpg,Mango\Insect_Damage\M371.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M395.jpg,Mango\Insect_Damage\M395.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M398.jpg,Mango\Insect_Damage\M398.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M403.jpg,Mango\Insect_Damage\M403.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M404.jpg,Mango\Insect_Damage\M404.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M408.jpg,Mango\Insect_Damage\M408.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M409.jpg,Mango\Insect_Damage\M409.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4235.jpg,Mango\Insect_Damage\M4235.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4247.jpg,Mango\Insect_Damage\M4247.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4248.jpg,Mango\Insect_Damage\M4248.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4249.jpg,Mango\Insect_Damage\M4249.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4250.jpg,Mango\Insect_Damage\M4250.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4251.jpg,Mango\Insect_Damage\M4251.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4255.jpg,Mango\Insect_Damage\M4255.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4269.jpg,Mango\Insect_Damage\M4269.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4702.jpg,Mango\Insect_Damage\M4702.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4704.jpg,Mango\Insect_Damage\M4704.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4705.jpg,Mango\Insect_Damage\M4705.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4711.jpg,Mango\Insect_Damage\M4711.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4712.jpg,Mango\Insect_Damage\M4712.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4716.jpg,Mango\Insect_Damage\M4716.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4719.jpg,Mango\Insect_Damage\M4719.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4722.jpg,Mango\Insect_Damage\M4722.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4728.jpg,Mango\Insect_Damage\M4728.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4736.jpg,Mango\Insect_Damage\M4736.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4738.jpg,Mango\Insect_Damage\M4738.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4753.jpg,Mango\Insect_Damage\M4753.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4754.jpg,Mango\Insect_Damage\M4754.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4755.jpg,Mango\Insect_Damage\M4755.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4756.jpg,Mango\Insect_Damage\M4756.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4788.jpg,Mango\Insect_Damage\M4788.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4789.jpg,Mango\Insect_Damage\M4789.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4790.jpg,Mango\Insect_Damage\M4790.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4826.jpg,Mango\Insect_Damage\M4826.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4842.jpg,Mango\Insect_Damage\M4842.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4850.jpg,Mango\Insect_Damage\M4850.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4875.jpg,Mango\Insect_Damage\M4875.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4887.jpg,Mango\Insect_Damage\M4887.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4888.jpg,Mango\Insect_Damage\M4888.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4893.jpg,Mango\Insect_Damage\M4893.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4908.jpg,Mango\Insect_Damage\M4908.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4910.jpg,Mango\Insect_Damage\M4910.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4911.jpg,Mango\Insect_Damage\M4911.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4989.jpg,Mango\Insect_Damage\M4989.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M4991.jpg,Mango\Insect_Damage\M4991.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5000.jpg,Mango\Insect_Damage\M5000.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5092.jpg,Mango\Insect_Damage\M5092.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5105.jpg,Mango\Insect_Damage\M5105.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M513.jpg,Mango\Insect_Damage\M513.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5133.jpg,Mango\Insect_Damage\M5133.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5137.jpg,Mango\Insect_Damage\M5137.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5145.jpg,Mango\Insect_Damage\M5145.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5154.jpg,Mango\Insect_Damage\M5154.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5158.jpg,Mango\Insect_Damage\M5158.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5173.jpg,Mango\Insect_Damage\M5173.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5174.jpg,Mango\Insect_Damage\M5174.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5180.jpg,Mango\Insect_Damage\M5180.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5186.jpg,Mango\Insect_Damage\M5186.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M521.jpg,Mango\Insect_Damage\M521.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5221.jpg,Mango\Insect_Damage\M5221.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5222.jpg,Mango\Insect_Damage\M5222.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M524.jpg,Mango\Insect_Damage\M524.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5253.jpg,Mango\Insect_Damage\M5253.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5254.jpg,Mango\Insect_Damage\M5254.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5485.jpg,Mango\Insect_Damage\M5485.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5486.jpg,Mango\Insect_Damage\M5486.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5487.jpg,Mango\Insect_Damage\M5487.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5490.jpg,Mango\Insect_Damage\M5490.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5494.jpg,Mango\Insect_Damage\M5494.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5495.jpg,Mango\Insect_Damage\M5495.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5496.jpg,Mango\Insect_Damage\M5496.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5497.jpg,Mango\Insect_Damage\M5497.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5498.jpg,Mango\Insect_Damage\M5498.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5499.jpg,Mango\Insect_Damage\M5499.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5505.jpg,Mango\Insect_Damage\M5505.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5507.jpg,Mango\Insect_Damage\M5507.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5509.jpg,Mango\Insect_Damage\M5509.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5510.jpg,Mango\Insect_Damage\M5510.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5511.jpg,Mango\Insect_Damage\M5511.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5512.jpg,Mango\Insect_Damage\M5512.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5513.jpg,Mango\Insect_Damage\M5513.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5514.jpg,Mango\Insect_Damage\M5514.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5517.jpg,Mango\Insect_Damage\M5517.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5518.jpg,Mango\Insect_Damage\M5518.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5529.jpg,Mango\Insect_Damage\M5529.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5530.jpg,Mango\Insect_Damage\M5530.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5532.jpg,Mango\Insect_Damage\M5532.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5535.jpg,Mango\Insect_Damage\M5535.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5589.jpg,Mango\Insect_Damage\M5589.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5603.jpg,Mango\Insect_Damage\M5603.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5667.jpg,Mango\Insect_Damage\M5667.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5676.jpg,Mango\Insect_Damage\M5676.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5683.jpg,Mango\Insect_Damage\M5683.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5685.jpg,Mango\Insect_Damage\M5685.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5686.jpg,Mango\Insect_Damage\M5686.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5687.jpg,Mango\Insect_Damage\M5687.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5693.jpg,Mango\Insect_Damage\M5693.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5694.jpg,Mango\Insect_Damage\M5694.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5696.jpg,Mango\Insect_Damage\M5696.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5700.jpg,Mango\Insect_Damage\M5700.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5711.jpg,Mango\Insect_Damage\M5711.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5712.jpg,Mango\Insect_Damage\M5712.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5714.jpg,Mango\Insect_Damage\M5714.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5717.jpg,Mango\Insect_Damage\M5717.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5720.jpg,Mango\Insect_Damage\M5720.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5721.jpg,Mango\Insect_Damage\M5721.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5724.jpg,Mango\Insect_Damage\M5724.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5725.jpg,Mango\Insect_Damage\M5725.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5726.jpg,Mango\Insect_Damage\M5726.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5731.jpg,Mango\Insect_Damage\M5731.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5734.jpg,Mango\Insect_Damage\M5734.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5736.jpg,Mango\Insect_Damage\M5736.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5738.jpg,Mango\Insect_Damage\M5738.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5739.jpg,Mango\Insect_Damage\M5739.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5740.jpg,Mango\Insect_Damage\M5740.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5743.jpg,Mango\Insect_Damage\M5743.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5744.jpg,Mango\Insect_Damage\M5744.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5745.jpg,Mango\Insect_Damage\M5745.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5746.jpg,Mango\Insect_Damage\M5746.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5748.jpg,Mango\Insect_Damage\M5748.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5750.jpg,Mango\Insect_Damage\M5750.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5752.jpg,Mango\Insect_Damage\M5752.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5755.jpg,Mango\Insect_Damage\M5755.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5756.jpg,Mango\Insect_Damage\M5756.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5757.jpg,Mango\Insect_Damage\M5757.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5760.jpg,Mango\Insect_Damage\M5760.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5763.jpg,Mango\Insect_Damage\M5763.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5765.jpg,Mango\Insect_Damage\M5765.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5768.jpg,Mango\Insect_Damage\M5768.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5769.jpg,Mango\Insect_Damage\M5769.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5771.jpg,Mango\Insect_Damage\M5771.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5772.jpg,Mango\Insect_Damage\M5772.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5779.jpg,Mango\Insect_Damage\M5779.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5780.jpg,Mango\Insect_Damage\M5780.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5781.jpg,Mango\Insect_Damage\M5781.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5784.jpg,Mango\Insect_Damage\M5784.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5786.jpg,Mango\Insect_Damage\M5786.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5787.jpg,Mango\Insect_Damage\M5787.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5788.jpg,Mango\Insect_Damage\M5788.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5789.jpg,Mango\Insect_Damage\M5789.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5792.jpg,Mango\Insect_Damage\M5792.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5793.jpg,Mango\Insect_Damage\M5793.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5797.jpg,Mango\Insect_Damage\M5797.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5798.jpg,Mango\Insect_Damage\M5798.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5801.jpg,Mango\Insect_Damage\M5801.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5802.jpg,Mango\Insect_Damage\M5802.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5806.jpg,Mango\Insect_Damage\M5806.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5807.jpg,Mango\Insect_Damage\M5807.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5808.jpg,Mango\Insect_Damage\M5808.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5810.jpg,Mango\Insect_Damage\M5810.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5811.jpg,Mango\Insect_Damage\M5811.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5812.jpg,Mango\Insect_Damage\M5812.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5815.jpg,Mango\Insect_Damage\M5815.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5816.jpg,Mango\Insect_Damage\M5816.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5831.jpg,Mango\Insect_Damage\M5831.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5850.jpg,Mango\Insect_Damage\M5850.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5851.jpg,Mango\Insect_Damage\M5851.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5863.jpg,Mango\Insect_Damage\M5863.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5864.jpg,Mango\Insect_Damage\M5864.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5865.jpg,Mango\Insect_Damage\M5865.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M5890.jpg,Mango\Insect_Damage\M5890.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6243.jpg,Mango\Insect_Damage\M6243.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6263.jpg,Mango\Insect_Damage\M6263.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M636.jpg,Mango\Insect_Damage\M636.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6369.jpg,Mango\Insect_Damage\M6369.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6372.jpg,Mango\Insect_Damage\M6372.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6377.jpg,Mango\Insect_Damage\M6377.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6378.jpg,Mango\Insect_Damage\M6378.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6403.jpg,Mango\Insect_Damage\M6403.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6404.jpg,Mango\Insect_Damage\M6404.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6419.jpg,Mango\Insect_Damage\M6419.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M642.jpg,Mango\Insect_Damage\M642.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6421.jpg,Mango\Insect_Damage\M6421.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6424.jpg,Mango\Insect_Damage\M6424.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6427.jpg,Mango\Insect_Damage\M6427.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M643.jpg,Mango\Insect_Damage\M643.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6437.jpg,Mango\Insect_Damage\M6437.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6438.jpg,Mango\Insect_Damage\M6438.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M644.jpg,Mango\Insect_Damage\M644.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6442.jpg,Mango\Insect_Damage\M6442.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M645.jpg,Mango\Insect_Damage\M645.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6451.jpg,Mango\Insect_Damage\M6451.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6452.jpg,Mango\Insect_Damage\M6452.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6453.jpg,Mango\Insect_Damage\M6453.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6459.jpg,Mango\Insect_Damage\M6459.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6462.jpg,Mango\Insect_Damage\M6462.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6471.jpg,Mango\Insect_Damage\M6471.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6477.jpg,Mango\Insect_Damage\M6477.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M648.jpg,Mango\Insect_Damage\M648.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6481.jpg,Mango\Insect_Damage\M6481.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6487.jpg,Mango\Insect_Damage\M6487.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M649.jpg,Mango\Insect_Damage\M649.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6490.jpg,Mango\Insect_Damage\M6490.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6491.jpg,Mango\Insect_Damage\M6491.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6492.jpg,Mango\Insect_Damage\M6492.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6493.jpg,Mango\Insect_Damage\M6493.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6494.jpg,Mango\Insect_Damage\M6494.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6495.jpg,Mango\Insect_Damage\M6495.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6497.jpg,Mango\Insect_Damage\M6497.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6499.jpg,Mango\Insect_Damage\M6499.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6508.jpg,Mango\Insect_Damage\M6508.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6515.jpg,Mango\Insect_Damage\M6515.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6521.jpg,Mango\Insect_Damage\M6521.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6522.jpg,Mango\Insect_Damage\M6522.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6525.jpg,Mango\Insect_Damage\M6525.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M653.jpg,Mango\Insect_Damage\M653.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6545.jpg,Mango\Insect_Damage\M6545.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M6547.jpg,Mango\Insect_Damage\M6547.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M673.jpg,Mango\Insect_Damage\M673.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M696.jpg,Mango\Insect_Damage\M696.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M697.jpg,Mango\Insect_Damage\M697.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M698.jpg,Mango\Insect_Damage\M698.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M701.jpg,Mango\Insect_Damage\M701.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M704.jpg,Mango\Insect_Damage\M704.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M705.jpg,Mango\Insect_Damage\M705.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M708.jpg,Mango\Insect_Damage\M708.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M711.jpg,Mango\Insect_Damage\M711.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M723.jpg,Mango\Insect_Damage\M723.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M726.jpg,Mango\Insect_Damage\M726.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M728.jpg,Mango\Insect_Damage\M728.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M752.jpg,Mango\Insect_Damage\M752.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M753.jpg,Mango\Insect_Damage\M753.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M754.jpg,Mango\Insect_Damage\M754.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M760.jpg,Mango\Insect_Damage\M760.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M767.jpg,Mango\Insect_Damage\M767.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M769.jpg,Mango\Insect_Damage\M769.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M770.jpg,Mango\Insect_Damage\M770.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M771.jpg,Mango\Insect_Damage\M771.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M774.jpg,Mango\Insect_Damage\M774.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M775.jpg,Mango\Insect_Damage\M775.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M784.jpg,Mango\Insect_Damage\M784.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M786.jpg,Mango\Insect_Damage\M786.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M789.jpg,Mango\Insect_Damage\M789.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M790.jpg,Mango\Insect_Damage\M790.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M791.jpg,Mango\Insect_Damage\M791.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M794.jpg,Mango\Insect_Damage\M794.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M796.jpg,Mango\Insect_Damage\M796.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M803.jpg,Mango\Insect_Damage\M803.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M804.jpg,Mango\Insect_Damage\M804.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M807.jpg,Mango\Insect_Damage\M807.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M825.jpg,Mango\Insect_Damage\M825.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M827.jpg,Mango\Insect_Damage\M827.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M829.jpg,Mango\Insect_Damage\M829.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M83.jpg,Mango\Insect_Damage\M83.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M830.jpg,Mango\Insect_Damage\M830.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M831.jpg,Mango\Insect_Damage\M831.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M832.jpg,Mango\Insect_Damage\M832.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M84.jpg,Mango\Insect_Damage\M84.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M844.jpg,Mango\Insect_Damage\M844.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M861.jpg,Mango\Insect_Damage\M861.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M863.jpg,Mango\Insect_Damage\M863.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M865.jpg,Mango\Insect_Damage\M865.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M867.jpg,Mango\Insect_Damage\M867.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M868.jpg,Mango\Insect_Damage\M868.jpg,OSError: broken data stream when reading image file
+Mango,Insect_Damage,M872.jpg,Mango\Insect_Damage\M872.jpg,OSError: broken data stream when reading image file
+Mango,Mango_Malformation,M42.jpg,Mango\Mango_Malformation\M42.jpg,OSError: broken data stream when reading image file
+Mango,Mango_Malformation,M46.jpg,Mango\Mango_Malformation\M46.jpg,OSError: broken data stream when reading image file
+Mango,Mango_Malformation,M73.jpg,Mango\Mango_Malformation\M73.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M100.jpg,Mango\Powdery_Mildew\M100.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1138.jpg,Mango\Powdery_Mildew\M1138.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1181.jpg,Mango\Powdery_Mildew\M1181.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1182.jpg,Mango\Powdery_Mildew\M1182.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1186.jpg,Mango\Powdery_Mildew\M1186.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1189.jpg,Mango\Powdery_Mildew\M1189.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1190.jpg,Mango\Powdery_Mildew\M1190.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1191.jpg,Mango\Powdery_Mildew\M1191.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1194.jpg,Mango\Powdery_Mildew\M1194.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1197.jpg,Mango\Powdery_Mildew\M1197.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M120.jpg,Mango\Powdery_Mildew\M120.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1201.jpg,Mango\Powdery_Mildew\M1201.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1205.jpg,Mango\Powdery_Mildew\M1205.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1206.jpg,Mango\Powdery_Mildew\M1206.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1207.jpg,Mango\Powdery_Mildew\M1207.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M122.jpg,Mango\Powdery_Mildew\M122.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M123.jpg,Mango\Powdery_Mildew\M123.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1381.jpg,Mango\Powdery_Mildew\M1381.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1507.jpg,Mango\Powdery_Mildew\M1507.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1671.jpg,Mango\Powdery_Mildew\M1671.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1673.jpg,Mango\Powdery_Mildew\M1673.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M1682.jpg,Mango\Powdery_Mildew\M1682.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M2043.jpg,Mango\Powdery_Mildew\M2043.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M2044.jpg,Mango\Powdery_Mildew\M2044.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M2047.jpg,Mango\Powdery_Mildew\M2047.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M317.jpg,Mango\Powdery_Mildew\M317.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M437.jpg,Mango\Powdery_Mildew\M437.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M442.jpg,Mango\Powdery_Mildew\M442.jpg,OSError: broken data stream when reading image file
+Mango,Powdery_Mildew,M462.jpg,Mango\Powdery_Mildew\M462.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M1473.jpg,Mango\Red_Rust\M1473.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2002.jpg,Mango\Red_Rust\M2002.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2036.jpg,Mango\Red_Rust\M2036.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2037.jpg,Mango\Red_Rust\M2037.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2038.jpg,Mango\Red_Rust\M2038.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2088.jpg,Mango\Red_Rust\M2088.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2089.jpg,Mango\Red_Rust\M2089.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2090.jpg,Mango\Red_Rust\M2090.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2091.jpg,Mango\Red_Rust\M2091.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2665.jpg,Mango\Red_Rust\M2665.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2853.jpg,Mango\Red_Rust\M2853.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2855.jpg,Mango\Red_Rust\M2855.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M2879.jpg,Mango\Red_Rust\M2879.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M6949.jpg,Mango\Red_Rust\M6949.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M6950.jpg,Mango\Red_Rust\M6950.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M7368.jpg,Mango\Red_Rust\M7368.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M7370.jpg,Mango\Red_Rust\M7370.jpg,OSError: broken data stream when reading image file
+Mango,Red_Rust,M7371.jpg,Mango\Red_Rust\M7371.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,IMG20260608084840.jpg,Mango\Sooty_Mould\IMG20260608084840.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,IMG20260608091015.jpg,Mango\Sooty_Mould\IMG20260608091015.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,IMG20260608091017.jpg,Mango\Sooty_Mould\IMG20260608091017.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M1736.jpg,Mango\Sooty_Mould\M1736.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M1839.jpg,Mango\Sooty_Mould\M1839.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M1840.jpg,Mango\Sooty_Mould\M1840.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M1854.jpg,Mango\Sooty_Mould\M1854.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M2094.jpg,Mango\Sooty_Mould\M2094.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M2095.jpg,Mango\Sooty_Mould\M2095.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M2702.jpg,Mango\Sooty_Mould\M2702.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M6441.jpg,Mango\Sooty_Mould\M6441.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M6442.jpg,Mango\Sooty_Mould\M6442.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M6444.jpg,Mango\Sooty_Mould\M6444.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M6567.jpg,Mango\Sooty_Mould\M6567.jpg,OSError: broken data stream when reading image file
+Mango,Sooty_Mould,M999.jpg,Mango\Sooty_Mould\M999.jpg,OSError: broken data stream when reading image file

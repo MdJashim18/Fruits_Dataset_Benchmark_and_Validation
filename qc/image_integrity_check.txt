@@ -1,0 +1,6 @@
+=== Strict Image Integrity Check ===
+
+Total metadata records: 15062
+Strictly readable images: 15062
+Unreadable or missing images: 0
+Report file: D:\Research\All_Fruits\image_integrity_report.csv

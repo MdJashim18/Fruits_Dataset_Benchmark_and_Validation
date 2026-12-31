@@ -1,0 +1,1881 @@
+iaa_id,filename,species,class_label,relative_path
+IAA_00000,M7301.jpg,Mango,Anthracnose,Mango\Anthracnose\M7301.jpg
+IAA_00001,L3650.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3650.jpg
+IAA_00002,M6795.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6795.jpg
+IAA_00003,L 1539.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 1539.jpg
+IAA_00004,Jackfruit596.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit596.jpg
+IAA_00005,M2337.jpg,Mango,Anthracnose,Mango\Anthracnose\M2337.jpg
+IAA_00006,L 3696.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 3696.jpg
+IAA_00007,M250.jpg,Mango,Anthracnose,Mango\Anthracnose\M250.jpg
+IAA_00008,M6796.jpg,Mango,Red_Rust,Mango\Red_Rust\M6796.jpg
+IAA_00009,M2195.jpg,Mango,Anthracnose,Mango\Anthracnose\M2195.jpg
+IAA_00010,Jackfruit1827.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1827.jpg
+IAA_00011,Jackfruit1198.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1198.jpg
+IAA_00012,L4634.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4634.jpg
+IAA_00013,M5780.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5780.jpg
+IAA_00014,Jackfruit1840.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1840.jpg
+IAA_00015,L3964.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3964.jpg
+IAA_00016,M1764.jpg,Mango,Anthracnose,Mango\Anthracnose\M1764.jpg
+IAA_00017,L 2296.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2296.jpg
+IAA_00018,M7231.jpg,Mango,Anthracnose,Mango\Anthracnose\M7231.jpg
+IAA_00019,L 2574.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2574.jpg
+IAA_00020,L3468.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3468.jpg
+IAA_00021,M5475.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5475.jpg
+IAA_00022,L 330.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 330.jpg
+IAA_00023,M762.jpg,Mango,Fungal,Mango\Fungal\M762.jpg
+IAA_00024,M6659.jpg,Mango,Anthracnose,Mango\Anthracnose\M6659.jpg
+IAA_00025,M794.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M794.jpg
+IAA_00026,L 3273.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3273.jpg
+IAA_00027,L3418.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3418.jpg
+IAA_00028,M6004.jpg,Mango,Anthracnose,Mango\Anthracnose\M6004.jpg
+IAA_00029,M 7626.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7626.jpg
+IAA_00030,Jackfruit1004.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1004.jpg
+IAA_00031,Jackfruit721.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit721.jpg
+IAA_00032,M797.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M797.jpg
+IAA_00033,M1422.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1422.jpg
+IAA_00034,L4203.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4203.jpg
+IAA_00035,Jackfruit1789.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1789.jpg
+IAA_00036,M4391.jpg,Mango,Anthracnose,Mango\Anthracnose\M4391.jpg
+IAA_00037,L 17.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 17.jpg
+IAA_00038,M4809.jpg,Mango,Anthracnose,Mango\Anthracnose\M4809.jpg
+IAA_00039,L 261.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 261.jpg
+IAA_00040,L4344.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L4344.jpg
+IAA_00041,L3978.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3978.jpg
+IAA_00042,M1858.jpg,Mango,Anthracnose,Mango\Anthracnose\M1858.jpg
+IAA_00043,Jackfruit1830.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1830.jpg
+IAA_00044,L3504.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L3504.jpg
+IAA_00045,L 3312.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3312.jpg
+IAA_00046,M6700.jpg,Mango,Healthy,Mango\Healthy\M6700.jpg
+IAA_00047,L 1897.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 1897.jpg
+IAA_00048,M2655.jpg,Mango,Healthy,Mango\Healthy\M2655.jpg
+IAA_00049,M6873.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6873.jpg
+IAA_00050,Jackfruit1648.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1648.jpg
+IAA_00051,M5598.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5598.jpg
+IAA_00052,L 3281.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 3281.jpg
+IAA_00053,M6484.jpg,Mango,Anthracnose,Mango\Anthracnose\M6484.jpg
+IAA_00054,L 2272.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2272.jpg
+IAA_00055,L4207.jpg,Lychee,Dieback,Lychee\Dieback\L4207.jpg
+IAA_00056,M1040.jpg,Mango,Anthracnose,Mango\Anthracnose\M1040.jpg
+IAA_00057,M2186.jpg,Mango,Healthy,Mango\Healthy\M2186.jpg
+IAA_00058,M2331.jpg,Mango,Anthracnose,Mango\Anthracnose\M2331.jpg
+IAA_00059,L 2280.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2280.jpg
+IAA_00060,M5020.jpg,Mango,Healthy,Mango\Healthy\M5020.jpg
+IAA_00061,L 27.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 27.jpg
+IAA_00062,Jackfruit1523.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1523.jpg
+IAA_00063,L3592.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3592.jpg
+IAA_00064,M7109.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M7109.jpg
+IAA_00065,Jackfruit505.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit505.jpg
+IAA_00066,L3985.jpg,Lychee,Dieback,Lychee\Dieback\L3985.jpg
+IAA_00067,Jackfruit1775.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1775.jpg
+IAA_00068,M1289.jpg,Mango,Anthracnose,Mango\Anthracnose\M1289.jpg
+IAA_00069,Jackfruit1404.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1404.jpg
+IAA_00070,M5560.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5560.jpg
+IAA_00071,L 2738.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2738.jpg
+IAA_00072,L4449.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4449.jpg
+IAA_00073,Jackfruit198.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit198.jpg
+IAA_00074,Jackfruit934.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit934.jpg
+IAA_00075,M172.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M172.jpg
+IAA_00076,M6701.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6701.jpg
+IAA_00077,M 7890.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M 7890.jpg
+IAA_00078,M1951.jpg,Mango,Anthracnose,Mango\Anthracnose\M1951.jpg
+IAA_00079,Jackfruit1550.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1550.jpg
+IAA_00080,M1555.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1555.jpg
+IAA_00081,M5535.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5535.jpg
+IAA_00082,L3771.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L3771.jpg
+IAA_00083,Jackfruit542.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit542.jpg
+IAA_00084,L3461.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3461.jpg
+IAA_00085,M6002.jpg,Mango,Anthracnose,Mango\Anthracnose\M6002.jpg
+IAA_00086,L 958.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 958.jpg
+IAA_00087,M1988.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1988.jpg
+IAA_00088,L3177.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3177.jpg
+IAA_00089,Jackfruit1625.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1625.jpg
+IAA_00090,M5743.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5743.jpg
+IAA_00091,Jackfruit1634.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1634.jpg
+IAA_00092,M1155.jpg,Mango,Healthy,Mango\Healthy\M1155.jpg
+IAA_00093,M5207.jpg,Mango,Healthy,Mango\Healthy\M5207.jpg
+IAA_00094,L 753.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 753.jpg
+IAA_00095,L 3604.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3604.jpg
+IAA_00096,L 437.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 437.jpg
+IAA_00097,L 1678.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1678.jpg
+IAA_00098,M2574.jpg,Mango,Anthracnose,Mango\Anthracnose\M2574.jpg
+IAA_00099,L 1663.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1663.jpg
+IAA_00100,L3334.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3334.jpg
+IAA_00101,M4226.jpg,Mango,Anthracnose,Mango\Anthracnose\M4226.jpg
+IAA_00102,L 2900.jpg,Lychee,Dieback,Lychee\Dieback\L 2900.jpg
+IAA_00103,M1130.jpg,Mango,Fungal,Mango\Fungal\M1130.jpg
+IAA_00104,M5330.jpg,Mango,Anthracnose,Mango\Anthracnose\M5330.jpg
+IAA_00105,M5276.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5276.jpg
+IAA_00106,M5517.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5517.jpg
+IAA_00107,Jackfruit1849.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1849.jpg
+IAA_00108,Jackfruit1974.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1974.jpg
+IAA_00109,Jackfruit1735.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1735.jpg
+IAA_00110,M5142.jpg,Mango,Healthy,Mango\Healthy\M5142.jpg
+IAA_00111,M5610.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5610.jpg
+IAA_00112,M672.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M672.jpg
+IAA_00113,M1102.jpg,Mango,Anthracnose,Mango\Anthracnose\M1102.jpg
+IAA_00114,M6794.jpg,Mango,Red_Rust,Mango\Red_Rust\M6794.jpg
+IAA_00115,L 3435.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3435.jpg
+IAA_00116,Jackfruit1899.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1899.jpg
+IAA_00117,Jackfruit1359.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1359.jpg
+IAA_00118,Jackfruit1491.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1491.jpg
+IAA_00119,L4282.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L4282.jpg
+IAA_00120,M6730.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6730.jpg
+IAA_00121,L4499.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4499.jpg
+IAA_00122,M4229.jpg,Mango,Healthy,Mango\Healthy\M4229.jpg
+IAA_00123,Jackfruit1320.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1320.jpg
+IAA_00124,M7270.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M7270.jpg
+IAA_00125,M6163.jpg,Mango,Anthracnose,Mango\Anthracnose\M6163.jpg
+IAA_00126,M1462.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M1462.jpg
+IAA_00127,Jackfruit514.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit514.jpg
+IAA_00128,M1025.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1025.jpg
+IAA_00129,Jackfruit1187.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1187.jpg
+IAA_00130,M3195.jpg,Mango,Healthy,Mango\Healthy\M3195.jpg
+IAA_00131,L3438.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3438.jpg
+IAA_00132,M 7934.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M 7934.jpg
+IAA_00133,L 2005.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2005.jpg
+IAA_00134,L3190.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3190.jpg
+IAA_00135,L4377.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4377.jpg
+IAA_00136,Jackfruit1322.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1322.jpg
+IAA_00137,M6696.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6696.jpg
+IAA_00138,Jackfruit329.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit329.jpg
+IAA_00139,Jackfruit1848.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1848.jpg
+IAA_00140,M7002.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M7002.jpg
+IAA_00141,M567.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M567.jpg
+IAA_00142,Jackfruit650.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit650.jpg
+IAA_00143,L 2189.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2189.jpg
+IAA_00144,Jackfruit464.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit464.jpg
+IAA_00145,Jackfruit159.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit159.jpg
+IAA_00146,M1917.jpg,Mango,Red_Rust,Mango\Red_Rust\M1917.jpg
+IAA_00147,Jackfruit1622.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1622.jpg
+IAA_00148,L 2291.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2291.jpg
+IAA_00149,M6847.jpg,Mango,Anthracnose,Mango\Anthracnose\M6847.jpg
+IAA_00150,L 2576.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2576.jpg
+IAA_00151,L3328.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3328.jpg
+IAA_00152,M4519.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4519.jpg
+IAA_00153,L3878.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L3878.jpg
+IAA_00154,Jackfruit1780.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1780.jpg
+IAA_00155,M4312.jpg,Mango,Red_Rust,Mango\Red_Rust\M4312.jpg
+IAA_00156,M5876.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5876.jpg
+IAA_00157,L 2872.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2872.jpg
+IAA_00158,M595.jpg,Mango,Fungal,Mango\Fungal\M595.jpg
+IAA_00159,M6578.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6578.jpg
+IAA_00160,Jackfruit1034.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1034.jpg
+IAA_00161,L3847.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3847.jpg
+IAA_00162,L 2802.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 2802.jpg
+IAA_00163,M 7701.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M 7701.jpg
+IAA_00164,Jackfruit1039.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1039.jpg
+IAA_00165,M7412.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M7412.jpg
+IAA_00166,M4258.jpg,Mango,Healthy,Mango\Healthy\M4258.jpg
+IAA_00167,Jackfruit1859.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1859.jpg
+IAA_00168,M1145.jpg,Mango,Fungal,Mango\Fungal\M1145.jpg
+IAA_00169,L 2051.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2051.jpg
+IAA_00170,L4073.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4073.jpg
+IAA_00171,M6762.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6762.jpg
+IAA_00172,L3797.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L3797.jpg
+IAA_00173,L 1071.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1071.jpg
+IAA_00174,M4904.jpg,Mango,Anthracnose,Mango\Anthracnose\M4904.jpg
+IAA_00175,Jackfruit1630.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1630.jpg
+IAA_00176,IMG20260608091735.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091735.jpg
+IAA_00177,M4343.jpg,Mango,Anthracnose,Mango\Anthracnose\M4343.jpg
+IAA_00178,M6125.jpg,Mango,Anthracnose,Mango\Anthracnose\M6125.jpg
+IAA_00179,Jackfruit1373.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1373.jpg
+IAA_00180,M1708.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1708.jpg
+IAA_00181,M767.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M767.jpg
+IAA_00182,M6365.jpg,Mango,Anthracnose,Mango\Anthracnose\M6365.jpg
+IAA_00183,Jackfruit28.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit28.jpg
+IAA_00184,L 2626.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2626.jpg
+IAA_00185,M5688.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5688.jpg
+IAA_00186,Jackfruit1695.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1695.jpg
+IAA_00187,Jackfruit1096.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1096.jpg
+IAA_00188,L 2508.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2508.jpg
+IAA_00189,Jackfruit1128.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1128.jpg
+IAA_00190,Jackfruit1874.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1874.jpg
+IAA_00191,M 7570.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M 7570.jpg
+IAA_00192,L3179.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3179.jpg
+IAA_00193,M119.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M119.jpg
+IAA_00194,Jackfruit73.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit73.jpg
+IAA_00195,L 3089.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3089.jpg
+IAA_00196,IMG20260608090958.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608090958.jpg
+IAA_00197,L4629.jpg,Lychee,Dieback,Lychee\Dieback\L4629.jpg
+IAA_00198,L 1850.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1850.jpg
+IAA_00199,Jackfruit1148.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1148.jpg
+IAA_00200,M6196.jpg,Mango,Healthy,Mango\Healthy\M6196.jpg
+IAA_00201,IMG20260608092446.jpg,Mango,Dieback,Mango\Dieback\IMG20260608092446.jpg
+IAA_00202,L 1968.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1968.jpg
+IAA_00203,L 3361.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 3361.jpg
+IAA_00204,Jackfruit50.jpg,Jackfruits,Leaf_Roller_Caterpillar,Jackfruits\Leaf_Roller_Caterpillar\Jackfruit50.jpg
+IAA_00205,Jackfruit1691.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1691.jpg
+IAA_00206,M 7827.jpg,Mango,Red_Rust,Mango\Red_Rust\M 7827.jpg
+IAA_00207,M6102.jpg,Mango,Anthracnose,Mango\Anthracnose\M6102.jpg
+IAA_00208,M192.jpg,Mango,Anthracnose,Mango\Anthracnose\M192.jpg
+IAA_00209,M7361.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M7361.jpg
+IAA_00210,M 7639.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7639.jpg
+IAA_00211,Jackfruit77.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit77.jpg
+IAA_00212,Jackfruit1730.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit1730.jpg
+IAA_00213,L 499.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 499.jpg
+IAA_00214,M4874.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4874.jpg
+IAA_00215,Jackfruit1037.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1037.jpg
+IAA_00216,Jackfruit1729.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1729.jpg
+IAA_00217,M1124.jpg,Mango,Fungal,Mango\Fungal\M1124.jpg
+IAA_00218,Jackfruit1329.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1329.jpg
+IAA_00219,Jackfruit508.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit508.jpg
+IAA_00220,Jackfruit1842.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1842.jpg
+IAA_00221,L 657.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 657.jpg
+IAA_00222,M1039.jpg,Mango,Anthracnose,Mango\Anthracnose\M1039.jpg
+IAA_00223,L 3574.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 3574.jpg
+IAA_00224,M754.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M754.jpg
+IAA_00225,Jackfruit1676.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1676.jpg
+IAA_00226,Jackfruit1946.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1946.jpg
+IAA_00227,M2438.jpg,Mango,Mite_Infestation,Mango\Mite_Infestation\M2438.jpg
+IAA_00228,M6949.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6949.jpg
+IAA_00229,M509.jpg,Mango,Healthy,Mango\Healthy\M509.jpg
+IAA_00230,M2329.jpg,Mango,Anthracnose,Mango\Anthracnose\M2329.jpg
+IAA_00231,Jackfruit107.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit107.jpg
+IAA_00232,L 65.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L 65.jpg
+IAA_00233,L 3116.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3116.jpg
+IAA_00234,L 3391.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3391.jpg
+IAA_00235,L 884.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 884.jpg
+IAA_00236,M6651.jpg,Mango,Red_Rust,Mango\Red_Rust\M6651.jpg
+IAA_00237,Jackfruit1422.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1422.jpg
+IAA_00238,Jackfruit1370.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1370.jpg
+IAA_00239,M2260.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M2260.jpg
+IAA_00240,M6454.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6454.jpg
+IAA_00241,Jackfruit696.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit696.jpg
+IAA_00242,IMG20260608092215.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608092215.jpg
+IAA_00243,L 67.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L 67.jpg
+IAA_00244,M6194.jpg,Mango,Anthracnose,Mango\Anthracnose\M6194.jpg
+IAA_00245,Jackfruit1787.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1787.jpg
+IAA_00246,M1300.jpg,Mango,Anthracnose,Mango\Anthracnose\M1300.jpg
+IAA_00247,L5181.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L5181.jpg
+IAA_00248,M5481.jpg,Mango,Anthracnose,Mango\Anthracnose\M5481.jpg
+IAA_00249,M6004.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6004.jpg
+IAA_00250,L 1122.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1122.jpg
+IAA_00251,M1112.jpg,Mango,Anthracnose,Mango\Anthracnose\M1112.jpg
+IAA_00252,Jackfruit74.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit74.jpg
+IAA_00253,M 7611.jpg,Mango,Healthy,Mango\Healthy\M 7611.jpg
+IAA_00254,M 7745.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7745.jpg
+IAA_00255,M975.jpg,Mango,Anthracnose,Mango\Anthracnose\M975.jpg
+IAA_00256,Jackfruit1733.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1733.jpg
+IAA_00257,L 737.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 737.jpg
+IAA_00258,M7306.jpg,Mango,Anthracnose,Mango\Anthracnose\M7306.jpg
+IAA_00259,Jackfruit1996.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1996.jpg
+IAA_00260,Jackfruit1872.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1872.jpg
+IAA_00261,M1101.jpg,Mango,Fungal,Mango\Fungal\M1101.jpg
+IAA_00262,M6089.jpg,Mango,Healthy,Mango\Healthy\M6089.jpg
+IAA_00263,Jackfruit1796.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1796.jpg
+IAA_00264,M2286.jpg,Mango,Healthy,Mango\Healthy\M2286.jpg
+IAA_00265,Jackfruit127.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit127.jpg
+IAA_00266,Jackfruit1027.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1027.jpg
+IAA_00267,M5218.jpg,Mango,Healthy,Mango\Healthy\M5218.jpg
+IAA_00268,M850.jpg,Mango,Anthracnose,Mango\Anthracnose\M850.jpg
+IAA_00269,IMG20260608091124.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091124.jpg
+IAA_00270,L3760.jpg,Lychee,Dieback,Lychee\Dieback\L3760.jpg
+IAA_00271,L5220.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L5220.jpg
+IAA_00272,M2256.jpg,Mango,Dieback,Mango\Dieback\M2256.jpg
+IAA_00273,L 2045.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2045.jpg
+IAA_00274,M6480.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6480.jpg
+IAA_00275,L4597.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4597.jpg
+IAA_00276,M5974.jpg,Mango,Anthracnose,Mango\Anthracnose\M5974.jpg
+IAA_00277,M2830.jpg,Mango,Dieback,Mango\Dieback\M2830.jpg
+IAA_00278,Jackfruit1560.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1560.jpg
+IAA_00279,L3285.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3285.jpg
+IAA_00280,M1273.jpg,Mango,Anthracnose,Mango\Anthracnose\M1273.jpg
+IAA_00281,M2456.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M2456.jpg
+IAA_00282,L 186.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 186.jpg
+IAA_00283,M43.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M43.jpg
+IAA_00284,M7370.jpg,Mango,Red_Rust,Mango\Red_Rust\M7370.jpg
+IAA_00285,L 1298.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1298.jpg
+IAA_00286,M2465.jpg,Mango,Anthracnose,Mango\Anthracnose\M2465.jpg
+IAA_00287,L 1881.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1881.jpg
+IAA_00288,M1800.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1800.jpg
+IAA_00289,M6353.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6353.jpg
+IAA_00290,M 7986.jpg,Mango,Healthy,Mango\Healthy\M 7986.jpg
+IAA_00291,Jackfruit953.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit953.jpg
+IAA_00292,Jackfruit1286.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1286.jpg
+IAA_00293,M 7790.jpg,Mango,Healthy,Mango\Healthy\M 7790.jpg
+IAA_00294,M4895.jpg,Mango,Anthracnose,Mango\Anthracnose\M4895.jpg
+IAA_00295,L 2415.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2415.jpg
+IAA_00296,L 2242.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2242.jpg
+IAA_00297,Jackfruit1511.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1511.jpg
+IAA_00298,M 7857.jpg,Mango,Red_Rust,Mango\Red_Rust\M 7857.jpg
+IAA_00299,Jackfruit1593.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1593.jpg
+IAA_00300,Jackfruit2006.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit2006.jpg
+IAA_00301,Jackfruit1807.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit1807.jpg
+IAA_00302,M4906.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4906.jpg
+IAA_00303,M1154.jpg,Mango,Fungal,Mango\Fungal\M1154.jpg
+IAA_00304,Jackfruit199.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit199.jpg
+IAA_00305,Jackfruit49.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit49.jpg
+IAA_00306,Jackfruit1417.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1417.jpg
+IAA_00307,IMG20260608085055.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608085055.jpg
+IAA_00308,M619.jpg,Mango,Fungal,Mango\Fungal\M619.jpg
+IAA_00309,M1564.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1564.jpg
+IAA_00310,M2139.jpg,Mango,Anthracnose,Mango\Anthracnose\M2139.jpg
+IAA_00311,M4675.jpg,Mango,Anthracnose,Mango\Anthracnose\M4675.jpg
+IAA_00312,M4307.jpg,Mango,Healthy,Mango\Healthy\M4307.jpg
+IAA_00313,L 3600.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 3600.jpg
+IAA_00314,M4804.jpg,Mango,Anthracnose,Mango\Anthracnose\M4804.jpg
+IAA_00315,M286.jpg,Mango,Healthy,Mango\Healthy\M286.jpg
+IAA_00316,M2495.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M2495.jpg
+IAA_00317,L 2064.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2064.jpg
+IAA_00318,M2571.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M2571.jpg
+IAA_00319,M7351.jpg,Mango,Dieback,Mango\Dieback\M7351.jpg
+IAA_00320,M 7937.jpg,Mango,Healthy,Mango\Healthy\M 7937.jpg
+IAA_00321,M3218.jpg,Mango,Healthy,Mango\Healthy\M3218.jpg
+IAA_00322,M1023.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1023.jpg
+IAA_00323,Jackfruit1853.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1853.jpg
+IAA_00324,M6512.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6512.jpg
+IAA_00325,L 3454.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3454.jpg
+IAA_00326,L 3277.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3277.jpg
+IAA_00327,L3939.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3939.jpg
+IAA_00328,Jackfruit663.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit663.jpg
+IAA_00329,M4760.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M4760.jpg
+IAA_00330,Jackfruit1641.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1641.jpg
+IAA_00331,L 3143.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3143.jpg
+IAA_00332,L 3507.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3507.jpg
+IAA_00333,L 3254.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3254.jpg
+IAA_00334,L 1654.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1654.jpg
+IAA_00335,L 640.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 640.jpg
+IAA_00336,L 2458.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2458.jpg
+IAA_00337,M6316.jpg,Mango,Anthracnose,Mango\Anthracnose\M6316.jpg
+IAA_00338,M4950.jpg,Mango,Anthracnose,Mango\Anthracnose\M4950.jpg
+IAA_00339,L4314.jpg,Lychee,Dieback,Lychee\Dieback\L4314.jpg
+IAA_00340,Jackfruit1328.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1328.jpg
+IAA_00341,L 992.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 992.jpg
+IAA_00342,Jackfruit705.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit705.jpg
+IAA_00343,Jackfruit92.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit92.jpg
+IAA_00344,M4324.jpg,Mango,Fungal,Mango\Fungal\M4324.jpg
+IAA_00345,Jackfruit1977.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1977.jpg
+IAA_00346,L 696.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 696.jpg
+IAA_00347,Jackfruit1708.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1708.jpg
+IAA_00348,M4946.jpg,Mango,Anthracnose,Mango\Anthracnose\M4946.jpg
+IAA_00349,L4454.jpg,Lychee,Dieback,Lychee\Dieback\L4454.jpg
+IAA_00350,L 582.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 582.jpg
+IAA_00351,Jackfruit1806.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit1806.jpg
+IAA_00352,L 3326.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 3326.jpg
+IAA_00353,M5619.jpg,Mango,Anthracnose,Mango\Anthracnose\M5619.jpg
+IAA_00354,M506.jpg,Mango,Healthy,Mango\Healthy\M506.jpg
+IAA_00355,L4784.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4784.jpg
+IAA_00356,M1015.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1015.jpg
+IAA_00357,L 1653.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1653.jpg
+IAA_00358,L 2416.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2416.jpg
+IAA_00359,IMG20260608084828.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608084828.jpg
+IAA_00360,L 1902.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1902.jpg
+IAA_00361,L4335.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L4335.jpg
+IAA_00362,Jackfruit320.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit320.jpg
+IAA_00363,L 2834.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2834.jpg
+IAA_00364,Jackfruit1935.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1935.jpg
+IAA_00365,M593.jpg,Mango,Fungal,Mango\Fungal\M593.jpg
+IAA_00366,L4166.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4166.jpg
+IAA_00367,L4372.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L4372.jpg
+IAA_00368,Jackfruit977.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit977.jpg
+IAA_00369,L 118.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 118.jpg
+IAA_00370,L 1917.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1917.jpg
+IAA_00371,M568.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M568.jpg
+IAA_00372,Jackfruit270.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit270.jpg
+IAA_00373,IMG20260608091817.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608091817.jpg
+IAA_00374,M4302.jpg,Mango,Healthy,Mango\Healthy\M4302.jpg
+IAA_00375,L3709.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3709.jpg
+IAA_00376,M592.jpg,Mango,Fungal,Mango\Fungal\M592.jpg
+IAA_00377,Jackfruit483.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit483.jpg
+IAA_00378,Jackfruit555.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit555.jpg
+IAA_00379,L4410.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4410.jpg
+IAA_00380,Jackfruit1838.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1838.jpg
+IAA_00381,L 2224.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2224.jpg
+IAA_00382,L 1449.jpg,Lychee,Dieback,Lychee\Dieback\L 1449.jpg
+IAA_00383,L 3067.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3067.jpg
+IAA_00384,M1144.jpg,Mango,Fungal,Mango\Fungal\M1144.jpg
+IAA_00385,L4054.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L4054.jpg
+IAA_00386,L3863.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L3863.jpg
+IAA_00387,M5039.jpg,Mango,Anthracnose,Mango\Anthracnose\M5039.jpg
+IAA_00388,L 1858.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 1858.jpg
+IAA_00389,L 691.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 691.jpg
+IAA_00390,M6758.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6758.jpg
+IAA_00391,M569.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M569.jpg
+IAA_00392,Jackfruit1455.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1455.jpg
+IAA_00393,L 1647.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1647.jpg
+IAA_00394,M2357.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M2357.jpg
+IAA_00395,L3721.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3721.jpg
+IAA_00396,L4204.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4204.jpg
+IAA_00397,Jackfruit1802.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit1802.jpg
+IAA_00398,Jackfruit1822.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1822.jpg
+IAA_00399,L3169.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L3169.jpg
+IAA_00400,L 139.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 139.jpg
+IAA_00401,L 3523.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3523.jpg
+IAA_00402,M141.jpg,Mango,Anthracnose,Mango\Anthracnose\M141.jpg
+IAA_00403,L3375.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3375.jpg
+IAA_00404,L 712.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 712.jpg
+IAA_00405,M1166.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1166.jpg
+IAA_00406,M6144.jpg,Mango,Anthracnose,Mango\Anthracnose\M6144.jpg
+IAA_00407,M6636.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6636.jpg
+IAA_00408,M6308.jpg,Mango,Anthracnose,Mango\Anthracnose\M6308.jpg
+IAA_00409,Jackfruit321.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit321.jpg
+IAA_00410,Jackfruit1629.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1629.jpg
+IAA_00411,Jackfruit166.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit166.jpg
+IAA_00412,M1449.jpg,Mango,Anthracnose,Mango\Anthracnose\M1449.jpg
+IAA_00413,M6424.jpg,Mango,Red_Rust,Mango\Red_Rust\M6424.jpg
+IAA_00414,Jackfruit1621.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1621.jpg
+IAA_00415,M519.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M519.jpg
+IAA_00416,L5087.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L5087.jpg
+IAA_00417,M6715.jpg,Mango,Healthy,Mango\Healthy\M6715.jpg
+IAA_00418,L4855.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4855.jpg
+IAA_00419,M6948.jpg,Mango,Red_Rust,Mango\Red_Rust\M6948.jpg
+IAA_00420,L 538.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 538.jpg
+IAA_00421,M273.jpg,Mango,Anthracnose,Mango\Anthracnose\M273.jpg
+IAA_00422,M7267.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M7267.jpg
+IAA_00423,Jackfruit933.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit933.jpg
+IAA_00424,Jackfruit1651.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1651.jpg
+IAA_00425,L 2770.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2770.jpg
+IAA_00426,M5461.jpg,Mango,Healthy,Mango\Healthy\M5461.jpg
+IAA_00427,L 1641.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1641.jpg
+IAA_00428,M6666.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6666.jpg
+IAA_00429,L4934.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4934.jpg
+IAA_00430,Jackfruit1671.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1671.jpg
+IAA_00431,L 3544.jpg,Lychee,Dieback,Lychee\Dieback\L 3544.jpg
+IAA_00432,L 830.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 830.jpg
+IAA_00433,L4483.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4483.jpg
+IAA_00434,L 498.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 498.jpg
+IAA_00435,Jackfruit268.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit268.jpg
+IAA_00436,L3904.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3904.jpg
+IAA_00437,L 3366.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3366.jpg
+IAA_00438,M5905.jpg,Mango,Anthracnose,Mango\Anthracnose\M5905.jpg
+IAA_00439,L4385.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4385.jpg
+IAA_00440,M6763.jpg,Mango,Anthracnose,Mango\Anthracnose\M6763.jpg
+IAA_00441,L 715.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 715.jpg
+IAA_00442,L3945.jpg,Lychee,Dieback,Lychee\Dieback\L3945.jpg
+IAA_00443,Jackfruit1559.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1559.jpg
+IAA_00444,Jackfruit318.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit318.jpg
+IAA_00445,Jackfruit1602.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1602.jpg
+IAA_00446,L3236.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3236.jpg
+IAA_00447,L 1181.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 1181.jpg
+IAA_00448,L 2756.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2756.jpg
+IAA_00449,M481.jpg,Mango,Healthy,Mango\Healthy\M481.jpg
+IAA_00450,L3815.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3815.jpg
+IAA_00451,M2407.jpg,Mango,Dieback,Mango\Dieback\M2407.jpg
+IAA_00452,L 1903.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1903.jpg
+IAA_00453,M763.jpg,Mango,Fungal,Mango\Fungal\M763.jpg
+IAA_00454,M4236.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4236.jpg
+IAA_00455,M1194.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1194.jpg
+IAA_00456,Jackfruit319.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit319.jpg
+IAA_00457,L 1605.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1605.jpg
+IAA_00458,M379.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M379.jpg
+IAA_00459,L 1034.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1034.jpg
+IAA_00460,L4908.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4908.jpg
+IAA_00461,L 1217.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1217.jpg
+IAA_00462,L 3294.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3294.jpg
+IAA_00463,M1621.jpg,Mango,Anthracnose,Mango\Anthracnose\M1621.jpg
+IAA_00464,L 3349.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3349.jpg
+IAA_00465,M2159.jpg,Mango,Anthracnose,Mango\Anthracnose\M2159.jpg
+IAA_00466,M4694.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4694.jpg
+IAA_00467,L4949.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4949.jpg
+IAA_00468,L3497.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L3497.jpg
+IAA_00469,Jackfruit1692.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1692.jpg
+IAA_00470,Jackfruit35.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit35.jpg
+IAA_00471,L 2061.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2061.jpg
+IAA_00472,L5088.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L5088.jpg
+IAA_00473,M6169.jpg,Mango,Anthracnose,Mango\Anthracnose\M6169.jpg
+IAA_00474,L3885.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L3885.jpg
+IAA_00475,M387.jpg,Mango,Healthy,Mango\Healthy\M387.jpg
+IAA_00476,Jackfruit148.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit148.jpg
+IAA_00477,Jackfruit1333.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1333.jpg
+IAA_00478,Jackfruit360.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit360.jpg
+IAA_00479,M3084.jpg,Mango,Anthracnose,Mango\Anthracnose\M3084.jpg
+IAA_00480,Jackfruit1782.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1782.jpg
+IAA_00481,Jackfruit1918.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1918.jpg
+IAA_00482,M4357.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4357.jpg
+IAA_00483,M6624.jpg,Mango,Anthracnose,Mango\Anthracnose\M6624.jpg
+IAA_00484,M165.jpg,Mango,Anthracnose,Mango\Anthracnose\M165.jpg
+IAA_00485,Jackfruit1218.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1218.jpg
+IAA_00486,L 1549.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1549.jpg
+IAA_00487,M7209.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M7209.jpg
+IAA_00488,L3621.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L3621.jpg
+IAA_00489,M5044.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M5044.jpg
+IAA_00490,M6398.jpg,Mango,Anthracnose,Mango\Anthracnose\M6398.jpg
+IAA_00491,L 2369.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2369.jpg
+IAA_00492,L 2977.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2977.jpg
+IAA_00493,Jackfruit1821.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1821.jpg
+IAA_00494,M6778.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6778.jpg
+IAA_00495,M2267.jpg,Mango,Anthracnose,Mango\Anthracnose\M2267.jpg
+IAA_00496,Jackfruit837.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit837.jpg
+IAA_00497,L 2745.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2745.jpg
+IAA_00498,L 2359.jpg,Lychee,Dieback,Lychee\Dieback\L 2359.jpg
+IAA_00499,M6933.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6933.jpg
+IAA_00500,Jackfruit862.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit862.jpg
+IAA_00501,M7261.jpg,Mango,Anthracnose,Mango\Anthracnose\M7261.jpg
+IAA_00502,M5093.jpg,Mango,Healthy,Mango\Healthy\M5093.jpg
+IAA_00503,M6961.jpg,Mango,Red_Rust,Mango\Red_Rust\M6961.jpg
+IAA_00504,M2996.jpg,Mango,Dieback,Mango\Dieback\M2996.jpg
+IAA_00505,L 1381.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1381.jpg
+IAA_00506,M764.jpg,Mango,Fungal,Mango\Fungal\M764.jpg
+IAA_00507,L 535.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 535.jpg
+IAA_00508,L5140.jpg,Lychee,Dieback,Lychee\Dieback\L5140.jpg
+IAA_00509,L 104.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 104.jpg
+IAA_00510,M4928.jpg,Mango,Healthy,Mango\Healthy\M4928.jpg
+IAA_00511,L 1084.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 1084.jpg
+IAA_00512,M1882.jpg,Mango,Healthy,Mango\Healthy\M1882.jpg
+IAA_00513,M6862.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6862.jpg
+IAA_00514,L 2994.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2994.jpg
+IAA_00515,L4653.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4653.jpg
+IAA_00516,M7404.jpg,Mango,Healthy,Mango\Healthy\M7404.jpg
+IAA_00517,M62.jpg,Mango,Anthracnose,Mango\Anthracnose\M62.jpg
+IAA_00518,Jackfruit461.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit461.jpg
+IAA_00519,L 732.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 732.jpg
+IAA_00520,M7157.jpg,Mango,Anthracnose,Mango\Anthracnose\M7157.jpg
+IAA_00521,Jackfruit1635.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1635.jpg
+IAA_00522,Jackfruit1461.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1461.jpg
+IAA_00523,M4660.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4660.jpg
+IAA_00524,M5483.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5483.jpg
+IAA_00525,M 7651.jpg,Mango,Dieback,Mango\Dieback\M 7651.jpg
+IAA_00526,L3963.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3963.jpg
+IAA_00527,L4598.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4598.jpg
+IAA_00528,Jackfruit1315.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1315.jpg
+IAA_00529,L 510.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 510.jpg
+IAA_00530,L 1180.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 1180.jpg
+IAA_00531,L4673.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4673.jpg
+IAA_00532,M5353.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5353.jpg
+IAA_00533,L 2628.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2628.jpg
+IAA_00534,M6317.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M6317.jpg
+IAA_00535,M570.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M570.jpg
+IAA_00536,M6327.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6327.jpg
+IAA_00537,M2147.jpg,Mango,Anthracnose,Mango\Anthracnose\M2147.jpg
+IAA_00538,M4238.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4238.jpg
+IAA_00539,Jackfruit158.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit158.jpg
+IAA_00540,M4625.jpg,Mango,Healthy,Mango\Healthy\M4625.jpg
+IAA_00541,M4925.jpg,Mango,Anthracnose,Mango\Anthracnose\M4925.jpg
+IAA_00542,M7100.jpg,Mango,Anthracnose,Mango\Anthracnose\M7100.jpg
+IAA_00543,M6724.jpg,Mango,Healthy,Mango\Healthy\M6724.jpg
+IAA_00544,M4900.jpg,Mango,Healthy,Mango\Healthy\M4900.jpg
+IAA_00545,M6844.jpg,Mango,Anthracnose,Mango\Anthracnose\M6844.jpg
+IAA_00546,M6547.jpg,Mango,Anthracnose,Mango\Anthracnose\M6547.jpg
+IAA_00547,M 7844.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7844.jpg
+IAA_00548,M6784.jpg,Mango,Anthracnose,Mango\Anthracnose\M6784.jpg
+IAA_00549,M896.jpg,Mango,Healthy,Mango\Healthy\M896.jpg
+IAA_00550,L 272.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 272.jpg
+IAA_00551,L 2454.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2454.jpg
+IAA_00552,M6492.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6492.jpg
+IAA_00553,L 1429.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1429.jpg
+IAA_00554,M2708.jpg,Mango,Anthracnose,Mango\Anthracnose\M2708.jpg
+IAA_00555,M1100.jpg,Mango,Fungal,Mango\Fungal\M1100.jpg
+IAA_00556,L3661.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L3661.jpg
+IAA_00557,m215.jpg,Mango,Anthracnose,Mango\Anthracnose\m215.jpg
+IAA_00558,Jackfruit194.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit194.jpg
+IAA_00559,M6360.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6360.jpg
+IAA_00560,Jackfruit1784.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1784.jpg
+IAA_00561,M6379.jpg,Mango,Anthracnose,Mango\Anthracnose\M6379.jpg
+IAA_00562,Jackfruit1503.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1503.jpg
+IAA_00563,L 2476.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2476.jpg
+IAA_00564,M46.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M46.jpg
+IAA_00565,L3903.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3903.jpg
+IAA_00566,Jackfruit439.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit439.jpg
+IAA_00567,M6880.jpg,Mango,Anthracnose,Mango\Anthracnose\M6880.jpg
+IAA_00568,M1143.jpg,Mango,Fungal,Mango\Fungal\M1143.jpg
+IAA_00569,Jackfruit113.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit113.jpg
+IAA_00570,M4884.jpg,Mango,Healthy,Mango\Healthy\M4884.jpg
+IAA_00571,M7397.jpg,Mango,Healthy,Mango\Healthy\M7397.jpg
+IAA_00572,Jackfruit1876.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1876.jpg
+IAA_00573,L 3575.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 3575.jpg
+IAA_00574,L 3457.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3457.jpg
+IAA_00575,L 3299.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 3299.jpg
+IAA_00576,M2070.jpg,Mango,Healthy,Mango\Healthy\M2070.jpg
+IAA_00577,M5165.jpg,Mango,Anthracnose,Mango\Anthracnose\M5165.jpg
+IAA_00578,M6392.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6392.jpg
+IAA_00579,L 1244.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1244.jpg
+IAA_00580,M6673.jpg,Mango,Anthracnose,Mango\Anthracnose\M6673.jpg
+IAA_00581,Jackfruit290.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit290.jpg
+IAA_00582,m 7906.jpg,Mango,Anthracnose,Mango\Anthracnose\m 7906.jpg
+IAA_00583,M4550.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4550.jpg
+IAA_00584,L4266.jpg,Lychee,Dieback,Lychee\Dieback\L4266.jpg
+IAA_00585,L3614.jpg,Lychee,Dieback,Lychee\Dieback\L3614.jpg
+IAA_00586,Jackfruit342.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit342.jpg
+IAA_00587,IMG20260608084935.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608084935.jpg
+IAA_00588,L 1199.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1199.jpg
+IAA_00589,Jackfruit491.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit491.jpg
+IAA_00590,M6611.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6611.jpg
+IAA_00591,Jackfruit974.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit974.jpg
+IAA_00592,M6831.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6831.jpg
+IAA_00593,Jackfruit1644.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1644.jpg
+IAA_00594,L 1981.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 1981.jpg
+IAA_00595,L 897.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 897.jpg
+IAA_00596,M906.jpg,Mango,Anthracnose,Mango\Anthracnose\M906.jpg
+IAA_00597,M620.jpg,Mango,Fungal,Mango\Fungal\M620.jpg
+IAA_00598,L 338.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 338.jpg
+IAA_00599,L 975.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 975.jpg
+IAA_00600,L4506.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4506.jpg
+IAA_00601,M885.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M885.jpg
+IAA_00602,Jackfruit485.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit485.jpg
+IAA_00603,M1122.jpg,Mango,Fungal,Mango\Fungal\M1122.jpg
+IAA_00604,M2207.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M2207.jpg
+IAA_00605,M5152.jpg,Mango,Anthracnose,Mango\Anthracnose\M5152.jpg
+IAA_00606,L 1839.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1839.jpg
+IAA_00607,M670.jpg,Mango,Healthy,Mango\Healthy\M670.jpg
+IAA_00608,M6989.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6989.jpg
+IAA_00609,M6583.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6583.jpg
+IAA_00610,L 892.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 892.jpg
+IAA_00611,M2433.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M2433.jpg
+IAA_00612,L3905.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3905.jpg
+IAA_00613,M3153.jpg,Mango,Anthracnose,Mango\Anthracnose\M3153.jpg
+IAA_00614,M7441.jpg,Mango,Healthy,Mango\Healthy\M7441.jpg
+IAA_00615,Jackfruit1924.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1924.jpg
+IAA_00616,L3968.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3968.jpg
+IAA_00617,M 7993.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7993.jpg
+IAA_00618,L 2805.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 2805.jpg
+IAA_00619,M6432.jpg,Mango,Healthy,Mango\Healthy\M6432.jpg
+IAA_00620,L 1367.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1367.jpg
+IAA_00621,Jackfruit1715.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1715.jpg
+IAA_00622,M5190.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M5190.jpg
+IAA_00623,L 2535.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2535.jpg
+IAA_00624,Jackfruit455.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit455.jpg
+IAA_00625,M6213.jpg,Mango,Anthracnose,Mango\Anthracnose\M6213.jpg
+IAA_00626,M2043.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M2043.jpg
+IAA_00627,L 3596.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 3596.jpg
+IAA_00628,Jackfruit1542.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit1542.jpg
+IAA_00629,M6320.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M6320.jpg
+IAA_00630,Jackfruit1292.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1292.jpg
+IAA_00631,Jackfruit521.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit521.jpg
+IAA_00632,M6785.jpg,Mango,Healthy,Mango\Healthy\M6785.jpg
+IAA_00633,M2271.jpg,Mango,Anthracnose,Mango\Anthracnose\M2271.jpg
+IAA_00634,M755.jpg,Mango,Anthracnose,Mango\Anthracnose\M755.jpg
+IAA_00635,Jackfruit1126.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1126.jpg
+IAA_00636,L4572.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4572.jpg
+IAA_00637,L3323.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3323.jpg
+IAA_00638,M543.jpg,Mango,Fungal,Mango\Fungal\M543.jpg
+IAA_00639,Jackfruit911.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit911.jpg
+IAA_00640,Jackfruit1973.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1973.jpg
+IAA_00641,M5050.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M5050.jpg
+IAA_00642,Jackfruit190.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit190.jpg
+IAA_00643,M4741.jpg,Mango,Healthy,Mango\Healthy\M4741.jpg
+IAA_00644,Jackfruit1804.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1804.jpg
+IAA_00645,M 7673.jpg,Mango,Dieback,Mango\Dieback\M 7673.jpg
+IAA_00646,L3979.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3979.jpg
+IAA_00647,Jackfruit64.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit64.jpg
+IAA_00648,IMG20260607125710.jpg,Mango,Dieback,Mango\Dieback\IMG20260607125710.jpg
+IAA_00649,M2778.jpg,Mango,Anthracnose,Mango\Anthracnose\M2778.jpg
+IAA_00650,Jackfruit1338.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1338.jpg
+IAA_00651,M2600.jpg,Mango,Anthracnose,Mango\Anthracnose\M2600.jpg
+IAA_00652,Jackfruit1643.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1643.jpg
+IAA_00653,L 3680.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3680.jpg
+IAA_00654,IMG20260608091143.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091143.jpg
+IAA_00655,M6533.jpg,Mango,Anthracnose,Mango\Anthracnose\M6533.jpg
+IAA_00656,M 7659.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M 7659.jpg
+IAA_00657,Jackfruit1727.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1727.jpg
+IAA_00658,L 465.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 465.jpg
+IAA_00659,Jackfruit533.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit533.jpg
+IAA_00660,Jackfruit1788.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1788.jpg
+IAA_00661,Jackfruit956.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit956.jpg
+IAA_00662,Jackfruit120.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit120.jpg
+IAA_00663,L 2565.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2565.jpg
+IAA_00664,Jackfruit1475.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1475.jpg
+IAA_00665,M6479.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6479.jpg
+IAA_00666,L3967.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3967.jpg
+IAA_00667,M931.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M931.jpg
+IAA_00668,M4355.jpg,Mango,Anthracnose,Mango\Anthracnose\M4355.jpg
+IAA_00669,M4479.jpg,Mango,Anthracnose,Mango\Anthracnose\M4479.jpg
+IAA_00670,M4294.jpg,Mango,Healthy,Mango\Healthy\M4294.jpg
+IAA_00671,L 286.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 286.jpg
+IAA_00672,Jackfruit567.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit567.jpg
+IAA_00673,M5596.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5596.jpg
+IAA_00674,L 3019.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 3019.jpg
+IAA_00675,L 3365.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3365.jpg
+IAA_00676,L 3433.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3433.jpg
+IAA_00677,M6268.jpg,Mango,Healthy,Mango\Healthy\M6268.jpg
+IAA_00678,L 2765.jpg,Lychee,Dieback,Lychee\Dieback\L 2765.jpg
+IAA_00679,Jackfruit1694.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1694.jpg
+IAA_00680,M6564.jpg,Mango,Anthracnose,Mango\Anthracnose\M6564.jpg
+IAA_00681,M3066.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M3066.jpg
+IAA_00682,M5193.jpg,Mango,Healthy,Mango\Healthy\M5193.jpg
+IAA_00683,L3484.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L3484.jpg
+IAA_00684,M1909.jpg,Mango,Anthracnose,Mango\Anthracnose\M1909.jpg
+IAA_00685,L 1566.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 1566.jpg
+IAA_00686,M5639.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5639.jpg
+IAA_00687,Jackfruit816.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit816.jpg
+IAA_00688,M6625.jpg,Mango,Anthracnose,Mango\Anthracnose\M6625.jpg
+IAA_00689,M2278.jpg,Mango,Dieback,Mango\Dieback\M2278.jpg
+IAA_00690,M2402.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M2402.jpg
+IAA_00691,Jackfruit1619.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1619.jpg
+IAA_00692,Jackfruit1947.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1947.jpg
+IAA_00693,M96.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M96.jpg
+IAA_00694,M4476.jpg,Mango,Anthracnose,Mango\Anthracnose\M4476.jpg
+IAA_00695,Jackfruit1720.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1720.jpg
+IAA_00696,Jackfruit1994.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1994.jpg
+IAA_00697,L 2861.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2861.jpg
+IAA_00698,Jackfruit1832.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1832.jpg
+IAA_00699,L 3537.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3537.jpg
+IAA_00700,L 1343.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1343.jpg
+IAA_00701,Jackfruit1469.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1469.jpg
+IAA_00702,L 3232.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3232.jpg
+IAA_00703,L 354.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 354.jpg
+IAA_00704,M1717.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1717.jpg
+IAA_00705,M2469.jpg,Mango,Anthracnose,Mango\Anthracnose\M2469.jpg
+IAA_00706,L4052.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4052.jpg
+IAA_00707,M5769.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5769.jpg
+IAA_00708,Jackfruit1773.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1773.jpg
+IAA_00709,L4170.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L4170.jpg
+IAA_00710,L 2735.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2735.jpg
+IAA_00711,M6009.jpg,Mango,Anthracnose,Mango\Anthracnose\M6009.jpg
+IAA_00712,M6094.jpg,Mango,Anthracnose,Mango\Anthracnose\M6094.jpg
+IAA_00713,Jackfruit1801.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit1801.jpg
+IAA_00714,M6708.jpg,Mango,Anthracnose,Mango\Anthracnose\M6708.jpg
+IAA_00715,Jackfruit936.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit936.jpg
+IAA_00716,Jackfruit1132.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1132.jpg
+IAA_00717,M3073.jpg,Mango,Anthracnose,Mango\Anthracnose\M3073.jpg
+IAA_00718,L4599.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4599.jpg
+IAA_00719,Jackfruit1847.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1847.jpg
+IAA_00720,M390.jpg,Mango,Healthy,Mango\Healthy\M390.jpg
+IAA_00721,L 1810.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1810.jpg
+IAA_00722,L4618.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4618.jpg
+IAA_00723,IMG20260608084617.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608084617.jpg
+IAA_00724,Jackfruit1344.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1344.jpg
+IAA_00725,L 1630.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1630.jpg
+IAA_00726,Jackfruit823.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit823.jpg
+IAA_00727,M6221.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6221.jpg
+IAA_00728,M6042.jpg,Mango,Red_Rust,Mango\Red_Rust\M6042.jpg
+IAA_00729,L 604.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 604.jpg
+IAA_00730,M5957.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5957.jpg
+IAA_00731,L 58.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 58.jpg
+IAA_00732,M5389.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5389.jpg
+IAA_00733,L 497.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 497.jpg
+IAA_00734,M4452.jpg,Mango,Anthracnose,Mango\Anthracnose\M4452.jpg
+IAA_00735,M6326.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6326.jpg
+IAA_00736,L 1532.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1532.jpg
+IAA_00737,Jackfruit869.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit869.jpg
+IAA_00738,M1569.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1569.jpg
+IAA_00739,L4005.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4005.jpg
+IAA_00740,Jackfruit157.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit157.jpg
+IAA_00741,Jackfruit595.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit595.jpg
+IAA_00742,L 571.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 571.jpg
+IAA_00743,L4243.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4243.jpg
+IAA_00744,M6656.jpg,Mango,Anthracnose,Mango\Anthracnose\M6656.jpg
+IAA_00745,Jackfruit1000.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1000.jpg
+IAA_00746,M626.jpg,Mango,Anthracnose,Mango\Anthracnose\M626.jpg
+IAA_00747,Jackfruit1781.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1781.jpg
+IAA_00748,M6492.jpg,Mango,Anthracnose,Mango\Anthracnose\M6492.jpg
+IAA_00749,L 164.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 164.jpg
+IAA_00750,M1852.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M1852.jpg
+IAA_00751,M44.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M44.jpg
+IAA_00752,IMG20260608091811.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091811.jpg
+IAA_00753,L 2967.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2967.jpg
+IAA_00754,L 2323.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2323.jpg
+IAA_00755,601.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\601.jpg
+IAA_00756,L 14.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L 14.jpg
+IAA_00757,Jackfruit502.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit502.jpg
+IAA_00758,L 1584.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1584.jpg
+IAA_00759,L 1095.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1095.jpg
+IAA_00760,L5078.jpg,Lychee,Dieback,Lychee\Dieback\L5078.jpg
+IAA_00761,M3082.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M3082.jpg
+IAA_00762,L 3029.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3029.jpg
+IAA_00763,Jackfruit566.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit566.jpg
+IAA_00764,M5302.jpg,Mango,Healthy,Mango\Healthy\M5302.jpg
+IAA_00765,L 2676.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2676.jpg
+IAA_00766,Jackfruit1595.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1595.jpg
+IAA_00767,Jackfruit1743.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1743.jpg
+IAA_00768,L 1313.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1313.jpg
+IAA_00769,L 63.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L 63.jpg
+IAA_00770,Jackfruit1017.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1017.jpg
+IAA_00771,Jackfruit1738.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1738.jpg
+IAA_00772,L4392.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4392.jpg
+IAA_00773,L 3485.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 3485.jpg
+IAA_00774,L3949.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3949.jpg
+IAA_00775,L 3338.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3338.jpg
+IAA_00776,L4328.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4328.jpg
+IAA_00777,L 568.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 568.jpg
+IAA_00778,M5922.jpg,Mango,Anthracnose,Mango\Anthracnose\M5922.jpg
+IAA_00779,L 1527.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1527.jpg
+IAA_00780,L4576.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4576.jpg
+IAA_00781,Jackfruit1029.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1029.jpg
+IAA_00782,Jackfruit432.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit432.jpg
+IAA_00783,L5219.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L5219.jpg
+IAA_00784,L 1642.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1642.jpg
+IAA_00785,M278.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M278.jpg
+IAA_00786,L 2662.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2662.jpg
+IAA_00787,M5054.jpg,Mango,Healthy,Mango\Healthy\M5054.jpg
+IAA_00788,M74.jpg,Mango,Healthy,Mango\Healthy\M74.jpg
+IAA_00789,M138.jpg,Mango,Anthracnose,Mango\Anthracnose\M138.jpg
+IAA_00790,M4712.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4712.jpg
+IAA_00791,M4406.jpg,Mango,Healthy,Mango\Healthy\M4406.jpg
+IAA_00792,L 1542.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1542.jpg
+IAA_00793,Jackfruit992.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit992.jpg
+IAA_00794,M2521.jpg,Mango,Dieback,Mango\Dieback\M2521.jpg
+IAA_00795,M26.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M26.jpg
+IAA_00796,Jackfruit1855.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1855.jpg
+IAA_00797,L 2303.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2303.jpg
+IAA_00798,M4844.jpg,Mango,Anthracnose,Mango\Anthracnose\M4844.jpg
+IAA_00799,M7305.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M7305.jpg
+IAA_00800,L 2833.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2833.jpg
+IAA_00801,Jackfruit359.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit359.jpg
+IAA_00802,L 73.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L 73.jpg
+IAA_00803,M7347.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M7347.jpg
+IAA_00804,Jackfruit885.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit885.jpg
+IAA_00805,Jackfruit16.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit16.jpg
+IAA_00806,M4580.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4580.jpg
+IAA_00807,M7341.jpg,Mango,Red_Rust,Mango\Red_Rust\M7341.jpg
+IAA_00808,Jackfruit944.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit944.jpg
+IAA_00809,L3303.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L3303.jpg
+IAA_00810,M4509.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4509.jpg
+IAA_00811,M862.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M862.jpg
+IAA_00812,M6424.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6424.jpg
+IAA_00813,M5845.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5845.jpg
+IAA_00814,Jackfruit1685.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1685.jpg
+IAA_00815,L 2356.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2356.jpg
+IAA_00816,Jackfruit597.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit597.jpg
+IAA_00817,M295.jpg,Mango,Anthracnose,Mango\Anthracnose\M295.jpg
+IAA_00818,M1196.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1196.jpg
+IAA_00819,M5682.jpg,Mango,Healthy,Mango\Healthy\M5682.jpg
+IAA_00820,L 906.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 906.jpg
+IAA_00821,Jackfruit1901.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1901.jpg
+IAA_00822,L 558.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 558.jpg
+IAA_00823,L 522.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 522.jpg
+IAA_00824,M1874.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1874.jpg
+IAA_00825,M6386.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6386.jpg
+IAA_00826,M98.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M98.jpg
+IAA_00827,M6972.jpg,Mango,Anthracnose,Mango\Anthracnose\M6972.jpg
+IAA_00828,M6718.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6718.jpg
+IAA_00829,L 2644.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2644.jpg
+IAA_00830,Jackfruit1878.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1878.jpg
+IAA_00831,Jackfruit1646.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1646.jpg
+IAA_00832,M 7805.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7805.jpg
+IAA_00833,M4246.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4246.jpg
+IAA_00834,M13.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M13.jpg
+IAA_00835,L 35.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 35.jpg
+IAA_00836,M362.jpg,Mango,Anthracnose,Mango\Anthracnose\M362.jpg
+IAA_00837,L 82.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 82.jpg
+IAA_00838,M5498.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5498.jpg
+IAA_00839,L 787.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 787.jpg
+IAA_00840,M2036.jpg,Mango,Red_Rust,Mango\Red_Rust\M2036.jpg
+IAA_00841,L 3418.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 3418.jpg
+IAA_00842,Jackfruit1922.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1922.jpg
+IAA_00843,L4547.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4547.jpg
+IAA_00844,Jackfruit1620.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1620.jpg
+IAA_00845,M2204.jpg,Mango,Dieback,Mango\Dieback\M2204.jpg
+IAA_00846,M1403.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1403.jpg
+IAA_00847,M4826.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4826.jpg
+IAA_00848,Jackfruit1058.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1058.jpg
+IAA_00849,Jackfruit1483.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1483.jpg
+IAA_00850,Jackfruit503.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit503.jpg
+IAA_00851,L 1668.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1668.jpg
+IAA_00852,Jackfruit707.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit707.jpg
+IAA_00853,M364.jpg,Mango,Anthracnose,Mango\Anthracnose\M364.jpg
+IAA_00854,M7050.jpg,Mango,Anthracnose,Mango\Anthracnose\M7050.jpg
+IAA_00855,L 3554.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3554.jpg
+IAA_00856,Jackfruit1613.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1613.jpg
+IAA_00857,L4051.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4051.jpg
+IAA_00858,M4605.jpg,Mango,Anthracnose,Mango\Anthracnose\M4605.jpg
+IAA_00859,Jackfruit532.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit532.jpg
+IAA_00860,M1159.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1159.jpg
+IAA_00861,L 3448.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3448.jpg
+IAA_00862,L4229.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4229.jpg
+IAA_00863,M5469.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5469.jpg
+IAA_00864,M 7988.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7988.jpg
+IAA_00865,M2697.jpg,Mango,Anthracnose,Mango\Anthracnose\M2697.jpg
+IAA_00866,L5247.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L5247.jpg
+IAA_00867,Jackfruit606.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit606.jpg
+IAA_00868,M6712.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6712.jpg
+IAA_00869,L4809.jpg,Lychee,Dieback,Lychee\Dieback\L4809.jpg
+IAA_00870,Jackfruit1350.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1350.jpg
+IAA_00871,L3106.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3106.jpg
+IAA_00872,L5234.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L5234.jpg
+IAA_00873,M6455.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6455.jpg
+IAA_00874,M6436.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6436.jpg
+IAA_00875,Jackfruit1618.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1618.jpg
+IAA_00876,Jackfruit1769.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1769.jpg
+IAA_00877,M 7728.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7728.jpg
+IAA_00878,Jackfruit1761.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1761.jpg
+IAA_00879,M1601.jpg,Mango,Anthracnose,Mango\Anthracnose\M1601.jpg
+IAA_00880,M4875.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4875.jpg
+IAA_00881,L 1676.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1676.jpg
+IAA_00882,M6616.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6616.jpg
+IAA_00883,L 189.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 189.jpg
+IAA_00884,L 68.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 68.jpg
+IAA_00885,Jackfruit345.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit345.jpg
+IAA_00886,Jackfruit1863.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1863.jpg
+IAA_00887,L 2167.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2167.jpg
+IAA_00888,L4488.jpg,Lychee,Dieback,Lychee\Dieback\L4488.jpg
+IAA_00889,L3187.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3187.jpg
+IAA_00890,M2598.jpg,Mango,Anthracnose,Mango\Anthracnose\M2598.jpg
+IAA_00891,M6895.jpg,Mango,Anthracnose,Mango\Anthracnose\M6895.jpg
+IAA_00892,M5812.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5812.jpg
+IAA_00893,L4368.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4368.jpg
+IAA_00894,Jackfruit600.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit600.jpg
+IAA_00895,M5558.jpg,Mango,Anthracnose,Mango\Anthracnose\M5558.jpg
+IAA_00896,M1126.jpg,Mango,Anthracnose,Mango\Anthracnose\M1126.jpg
+IAA_00897,L 1112.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1112.jpg
+IAA_00898,Jackfruit1656.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1656.jpg
+IAA_00899,Jackfruit734.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit734.jpg
+IAA_00900,Jackfruit1293.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1293.jpg
+IAA_00901,L 3217.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3217.jpg
+IAA_00902,Jackfruit1330.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1330.jpg
+IAA_00903,Jackfruit1684.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit1684.jpg
+IAA_00904,L 2578.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2578.jpg
+IAA_00905,Jackfruit1955.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1955.jpg
+IAA_00906,L 2680.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2680.jpg
+IAA_00907,M2437.jpg,Mango,Mite_Infestation,Mango\Mite_Infestation\M2437.jpg
+IAA_00908,Jackfruit691.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit691.jpg
+IAA_00909,M2873.jpg,Mango,Anthracnose,Mango\Anthracnose\M2873.jpg
+IAA_00910,M 7850.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M 7850.jpg
+IAA_00911,IMG20260608091520.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091520.jpg
+IAA_00912,L4322.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L4322.jpg
+IAA_00913,L4235.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4235.jpg
+IAA_00914,L 2848.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2848.jpg
+IAA_00915,L4042.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4042.jpg
+IAA_00916,M 7996.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7996.jpg
+IAA_00917,IMG20260608091002.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091002.jpg
+IAA_00918,M1075.jpg,Mango,Anthracnose,Mango\Anthracnose\M1075.jpg
+IAA_00919,M5347.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5347.jpg
+IAA_00920,L3185.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3185.jpg
+IAA_00921,M5421.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5421.jpg
+IAA_00922,IMG20260608092308.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608092308.jpg
+IAA_00923,L 987.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 987.jpg
+IAA_00924,Jackfruit1797.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1797.jpg
+IAA_00925,M4630.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4630.jpg
+IAA_00926,Jackfruit1834.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1834.jpg
+IAA_00927,M502.jpg,Mango,Healthy,Mango\Healthy\M502.jpg
+IAA_00928,IMG20260608084418.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608084418.jpg
+IAA_00929,Jackfruit1719.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1719.jpg
+IAA_00930,Jackfruit1975.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1975.jpg
+IAA_00931,M2492.jpg,Mango,Dieback,Mango\Dieback\M2492.jpg
+IAA_00932,Jackfruit1767.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1767.jpg
+IAA_00933,Jackfruit352.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit352.jpg
+IAA_00934,L 2177.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2177.jpg
+IAA_00935,M989.jpg,Mango,Anthracnose,Mango\Anthracnose\M989.jpg
+IAA_00936,M4395.jpg,Mango,Healthy,Mango\Healthy\M4395.jpg
+IAA_00937,Jackfruit1798.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1798.jpg
+IAA_00938,L 2461.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2461.jpg
+IAA_00939,L 2818.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2818.jpg
+IAA_00940,M4591.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M4591.jpg
+IAA_00941,Jackfruit1650.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1650.jpg
+IAA_00942,M6677.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6677.jpg
+IAA_00943,M433.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M433.jpg
+IAA_00944,L 201.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 201.jpg
+IAA_00945,M4372.jpg,Mango,Anthracnose,Mango\Anthracnose\M4372.jpg
+IAA_00946,M47.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M47.jpg
+IAA_00947,L4578.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4578.jpg
+IAA_00948,Jackfruit1321.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1321.jpg
+IAA_00949,L4400.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4400.jpg
+IAA_00950,M4686.jpg,Mango,Anthracnose,Mango\Anthracnose\M4686.jpg
+IAA_00951,M1160.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1160.jpg
+IAA_00952,L 1619.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1619.jpg
+IAA_00953,Jackfruit1607.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1607.jpg
+IAA_00954,Jackfruit774.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit774.jpg
+IAA_00955,L3404.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3404.jpg
+IAA_00956,Jackfruit226.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit226.jpg
+IAA_00957,Jackfruit1196.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1196.jpg
+IAA_00958,M4325.jpg,Mango,Fungal,Mango\Fungal\M4325.jpg
+IAA_00959,Jackfruit1296.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1296.jpg
+IAA_00960,L3747.jpg,Lychee,Dieback,Lychee\Dieback\L3747.jpg
+IAA_00961,L3900.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3900.jpg
+IAA_00962,M5508.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5508.jpg
+IAA_00963,L5246.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L5246.jpg
+IAA_00964,Jackfruit255.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit255.jpg
+IAA_00965,M1712.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1712.jpg
+IAA_00966,Jackfruit178.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit178.jpg
+IAA_00967,L 449.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 449.jpg
+IAA_00968,M5368.jpg,Mango,Anthracnose,Mango\Anthracnose\M5368.jpg
+IAA_00969,M6036.jpg,Mango,Anthracnose,Mango\Anthracnose\M6036.jpg
+IAA_00970,L 1822.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 1822.jpg
+IAA_00971,M7128.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M7128.jpg
+IAA_00972,L 761.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 761.jpg
+IAA_00973,M3225.jpg,Mango,Anthracnose,Mango\Anthracnose\M3225.jpg
+IAA_00974,M45.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M45.jpg
+IAA_00975,L 115.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 115.jpg
+IAA_00976,M4522.jpg,Mango,Anthracnose,Mango\Anthracnose\M4522.jpg
+IAA_00977,M179.jpg,Mango,Anthracnose,Mango\Anthracnose\M179.jpg
+IAA_00978,L 2384.jpg,Lychee,Dieback,Lychee\Dieback\L 2384.jpg
+IAA_00979,Jackfruit484.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit484.jpg
+IAA_00980,L 2888.jpg,Lychee,Dieback,Lychee\Dieback\L 2888.jpg
+IAA_00981,M6030.jpg,Mango,Anthracnose,Mango\Anthracnose\M6030.jpg
+IAA_00982,Jackfruit1785.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1785.jpg
+IAA_00983,M4230.jpg,Mango,Healthy,Mango\Healthy\M4230.jpg
+IAA_00984,M1763.jpg,Mango,Anthracnose,Mango\Anthracnose\M1763.jpg
+IAA_00985,L 2815.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2815.jpg
+IAA_00986,Jackfruit1050.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1050.jpg
+IAA_00987,Jackfruit1115.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1115.jpg
+IAA_00988,M2698.jpg,Mango,Anthracnose,Mango\Anthracnose\M2698.jpg
+IAA_00989,Jackfruit1668.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1668.jpg
+IAA_00990,M5148.jpg,Mango,Anthracnose,Mango\Anthracnose\M5148.jpg
+IAA_00991,L 77.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 77.jpg
+IAA_00992,L 2072.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2072.jpg
+IAA_00993,Jackfruit1649.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1649.jpg
+IAA_00994,M6405.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6405.jpg
+IAA_00995,Jackfruit1197.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1197.jpg
+IAA_00996,Jackfruit935.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit935.jpg
+IAA_00997,l 804.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\l 804.jpg
+IAA_00998,Jackfruit1589.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1589.jpg
+IAA_00999,M6057.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6057.jpg
+IAA_01000,L 402.jpg,Lychee,Dieback,Lychee\Dieback\L 402.jpg
+IAA_01001,M811.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M811.jpg
+IAA_01002,M 7752.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7752.jpg
+IAA_01003,L 2650.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2650.jpg
+IAA_01004,Jackfruit1638.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1638.jpg
+IAA_01005,L4223.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4223.jpg
+IAA_01006,L3423.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3423.jpg
+IAA_01007,M5575.jpg,Mango,Healthy,Mango\Healthy\M5575.jpg
+IAA_01008,M4357.jpg,Mango,Anthracnose,Mango\Anthracnose\M4357.jpg
+IAA_01009,L 1937.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1937.jpg
+IAA_01010,Jackfruit726.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit726.jpg
+IAA_01011,Jackfruit1502.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1502.jpg
+IAA_01012,L 37.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 37.jpg
+IAA_01013,Jackfruit1101.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1101.jpg
+IAA_01014,Jackfruit1728.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1728.jpg
+IAA_01015,L3463.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3463.jpg
+IAA_01016,Jackfruit1541.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit1541.jpg
+IAA_01017,M6702.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6702.jpg
+IAA_01018,Jackfruit1865.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1865.jpg
+IAA_01019,Jackfruit1734.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1734.jpg
+IAA_01020,Jackfruit136.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit136.jpg
+IAA_01021,Jackfruit482.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit482.jpg
+IAA_01022,Jackfruit1351.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1351.jpg
+IAA_01023,Jackfruit1335.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1335.jpg
+IAA_01024,M154.jpg,Mango,Anthracnose,Mango\Anthracnose\M154.jpg
+IAA_01025,M1929.jpg,Mango,Healthy,Mango\Healthy\M1929.jpg
+IAA_01026,L 238.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 238.jpg
+IAA_01027,L3046.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3046.jpg
+IAA_01028,M1044.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1044.jpg
+IAA_01029,L5310.jpg,Lychee,Dieback,Lychee\Dieback\L5310.jpg
+IAA_01030,Jackfruit1962.jpg,Jackfruits,Leaf_Roller_Caterpillar,Jackfruits\Leaf_Roller_Caterpillar\Jackfruit1962.jpg
+IAA_01031,L 143.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 143.jpg
+IAA_01032,IMG20260608084332.jpg,Mango,Dieback,Mango\Dieback\IMG20260608084332.jpg
+IAA_01033,L 2724.jpg,Lychee,Dieback,Lychee\Dieback\L 2724.jpg
+IAA_01034,IMG20260608092456.jpg,Mango,Dieback,Mango\Dieback\IMG20260608092456.jpg
+IAA_01035,L 1649.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 1649.jpg
+IAA_01036,M7167.jpg,Mango,Anthracnose,Mango\Anthracnose\M7167.jpg
+IAA_01037,M5509.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5509.jpg
+IAA_01038,Jackfruit261.jpg,Jackfruits,Dried_Leaf,Jackfruits\Dried_Leaf\Jackfruit261.jpg
+IAA_01039,M7489.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M7489.jpg
+IAA_01040,Jackfruit388.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit388.jpg
+IAA_01041,L 3060.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3060.jpg
+IAA_01042,Jackfruit188.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit188.jpg
+IAA_01043,M3206.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M3206.jpg
+IAA_01044,Jackfruit1815.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1815.jpg
+IAA_01045,M5644.jpg,Mango,Healthy,Mango\Healthy\M5644.jpg
+IAA_01046,M7322.jpg,Mango,Anthracnose,Mango\Anthracnose\M7322.jpg
+IAA_01047,L4236.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4236.jpg
+IAA_01048,M2106.jpg,Mango,Anthracnose,Mango\Anthracnose\M2106.jpg
+IAA_01049,Jackfruit1068.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1068.jpg
+IAA_01050,Jackfruit142.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit142.jpg
+IAA_01051,Jackfruit852.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit852.jpg
+IAA_01052,Jackfruit560.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit560.jpg
+IAA_01053,Jackfruit47.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit47.jpg
+IAA_01054,L 995.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 995.jpg
+IAA_01055,Jackfruit634.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit634.jpg
+IAA_01056,L3357.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3357.jpg
+IAA_01057,M4232.jpg,Mango,Fungal,Mango\Fungal\M4232.jpg
+IAA_01058,Jackfruit561.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit561.jpg
+IAA_01059,Jackfruit677.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit677.jpg
+IAA_01060,L 2043.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2043.jpg
+IAA_01061,L 10.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 10.jpg
+IAA_01062,Jackfruit1284.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1284.jpg
+IAA_01063,Jackfruit1206.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1206.jpg
+IAA_01064,M2755.jpg,Mango,Red_Rust,Mango\Red_Rust\M2755.jpg
+IAA_01065,L 2686.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2686.jpg
+IAA_01066,M 7687.jpg,Mango,Healthy,Mango\Healthy\M 7687.jpg
+IAA_01067,L4471.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4471.jpg
+IAA_01068,Jackfruit1476.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1476.jpg
+IAA_01069,Jackfruit1540.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1540.jpg
+IAA_01070,L 973.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 973.jpg
+IAA_01071,M6602.jpg,Mango,Anthracnose,Mango\Anthracnose\M6602.jpg
+IAA_01072,L 1801.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1801.jpg
+IAA_01073,M6535.jpg,Mango,Anthracnose,Mango\Anthracnose\M6535.jpg
+IAA_01074,Jackfruit1006.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1006.jpg
+IAA_01075,M2773.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M2773.jpg
+IAA_01076,L 1099.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1099.jpg
+IAA_01077,M1572.jpg,Mango,Anthracnose,Mango\Anthracnose\M1572.jpg
+IAA_01078,Jackfruit1312.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1312.jpg
+IAA_01079,Jackfruit1147.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1147.jpg
+IAA_01080,Jackfruit1888.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1888.jpg
+IAA_01081,M1935.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M1935.jpg
+IAA_01082,M1262.jpg,Mango,Anthracnose,Mango\Anthracnose\M1262.jpg
+IAA_01083,L 2706.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2706.jpg
+IAA_01084,M5272.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5272.jpg
+IAA_01085,M651.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M651.jpg
+IAA_01086,M2084.jpg,Mango,Red_Rust,Mango\Red_Rust\M2084.jpg
+IAA_01087,L3389.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3389.jpg
+IAA_01088,L5269.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L5269.jpg
+IAA_01089,Jackfruit728.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit728.jpg
+IAA_01090,Jackfruit1963.jpg,Jackfruits,Leaf_Roller_Caterpillar,Jackfruits\Leaf_Roller_Caterpillar\Jackfruit1963.jpg
+IAA_01091,IMG20260608085153.jpg,Mango,Dieback,Mango\Dieback\IMG20260608085153.jpg
+IAA_01092,Jackfruit192.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit192.jpg
+IAA_01093,M1652.jpg,Mango,Anthracnose,Mango\Anthracnose\M1652.jpg
+IAA_01094,Jackfruit1134.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1134.jpg
+IAA_01095,M 7723.jpg,Mango,Healthy,Mango\Healthy\M 7723.jpg
+IAA_01096,L 614.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 614.jpg
+IAA_01097,Jackfruit1897.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1897.jpg
+IAA_01098,M2289.jpg,Mango,Dieback,Mango\Dieback\M2289.jpg
+IAA_01099,M1737.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M1737.jpg
+IAA_01100,Jackfruit390.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit390.jpg
+IAA_01101,Jackfruit46.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit46.jpg
+IAA_01102,M886.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M886.jpg
+IAA_01103,M5802.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5802.jpg
+IAA_01104,L3607.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L3607.jpg
+IAA_01105,L 1913.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1913.jpg
+IAA_01106,M3129.jpg,Mango,Anthracnose,Mango\Anthracnose\M3129.jpg
+IAA_01107,M6202.jpg,Mango,Dieback,Mango\Dieback\M6202.jpg
+IAA_01108,Jackfruit892.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit892.jpg
+IAA_01109,M6410.jpg,Mango,Anthracnose,Mango\Anthracnose\M6410.jpg
+IAA_01110,M5002.jpg,Mango,Anthracnose,Mango\Anthracnose\M5002.jpg
+IAA_01111,M4952.jpg,Mango,Anthracnose,Mango\Anthracnose\M4952.jpg
+IAA_01112,Jackfruit676.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit676.jpg
+IAA_01113,IMG20260608091841.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091841.jpg
+IAA_01114,L 1179.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1179.jpg
+IAA_01115,M6756.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6756.jpg
+IAA_01116,L4162.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4162.jpg
+IAA_01117,L 3135.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3135.jpg
+IAA_01118,M4314.jpg,Mango,Anthracnose,Mango\Anthracnose\M4314.jpg
+IAA_01119,M4775.jpg,Mango,Anthracnose,Mango\Anthracnose\M4775.jpg
+IAA_01120,M7173.jpg,Mango,Healthy,Mango\Healthy\M7173.jpg
+IAA_01121,M1424.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1424.jpg
+IAA_01122,Jackfruit1654.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1654.jpg
+IAA_01123,M5932.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5932.jpg
+IAA_01124,M752.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M752.jpg
+IAA_01125,M5221.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5221.jpg
+IAA_01126,Jackfruit1393.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1393.jpg
+IAA_01127,L4853.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4853.jpg
+IAA_01128,M6594.jpg,Mango,Anthracnose,Mango\Anthracnose\M6594.jpg
+IAA_01129,L4131.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4131.jpg
+IAA_01130,Jackfruit263.jpg,Jackfruits,Dried_Leaf,Jackfruits\Dried_Leaf\Jackfruit263.jpg
+IAA_01131,L 2434.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2434.jpg
+IAA_01132,M6450.jpg,Mango,Anthracnose,Mango\Anthracnose\M6450.jpg
+IAA_01133,Jackfruit1352.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1352.jpg
+IAA_01134,Jackfruit1106.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1106.jpg
+IAA_01135,M4671.jpg,Mango,Anthracnose,Mango\Anthracnose\M4671.jpg
+IAA_01136,Jackfruit1879.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1879.jpg
+IAA_01137,M6996.jpg,Mango,Anthracnose,Mango\Anthracnose\M6996.jpg
+IAA_01138,M4281.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4281.jpg
+IAA_01139,M559.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M559.jpg
+IAA_01140,M2067.jpg,Mango,Healthy,Mango\Healthy\M2067.jpg
+IAA_01141,M3047.jpg,Mango,Anthracnose,Mango\Anthracnose\M3047.jpg
+IAA_01142,Jackfruit231.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit231.jpg
+IAA_01143,L 192.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 192.jpg
+IAA_01144,L 3308.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3308.jpg
+IAA_01145,Jackfruit1858.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1858.jpg
+IAA_01146,L 2465.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2465.jpg
+IAA_01147,Jackfruit510.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit510.jpg
+IAA_01148,L 1251.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1251.jpg
+IAA_01149,L4557.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4557.jpg
+IAA_01150,M6235.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6235.jpg
+IAA_01151,M 7627.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7627.jpg
+IAA_01152,L 2248.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2248.jpg
+IAA_01153,M973.jpg,Mango,Anthracnose,Mango\Anthracnose\M973.jpg
+IAA_01154,L 2016.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2016.jpg
+IAA_01155,L4516.jpg,Lychee,Dieback,Lychee\Dieback\L4516.jpg
+IAA_01156,L 711.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 711.jpg
+IAA_01157,M5356.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5356.jpg
+IAA_01158,L 2375.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2375.jpg
+IAA_01159,L 3142.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3142.jpg
+IAA_01160,L4209.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L4209.jpg
+IAA_01161,L3869.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3869.jpg
+IAA_01162,M6007.jpg,Mango,Anthracnose,Mango\Anthracnose\M6007.jpg
+IAA_01163,M1439.jpg,Mango,Anthracnose,Mango\Anthracnose\M1439.jpg
+IAA_01164,M5854.jpg,Mango,Anthracnose,Mango\Anthracnose\M5854.jpg
+IAA_01165,L 1514.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1514.jpg
+IAA_01166,Jackfruit1861.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1861.jpg
+IAA_01167,L 2884.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2884.jpg
+IAA_01168,M1665.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M1665.jpg
+IAA_01169,Jackfruit1816.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1816.jpg
+IAA_01170,L 165.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 165.jpg
+IAA_01171,L 1905.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1905.jpg
+IAA_01172,L 1044.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1044.jpg
+IAA_01173,L 1733.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1733.jpg
+IAA_01174,L 780.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 780.jpg
+IAA_01175,M6776.jpg,Mango,Dieback,Mango\Dieback\M6776.jpg
+IAA_01176,M3013.jpg,Mango,Healthy,Mango\Healthy\M3013.jpg
+IAA_01177,M2279.jpg,Mango,Dieback,Mango\Dieback\M2279.jpg
+IAA_01178,M3107.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M3107.jpg
+IAA_01179,M7399.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M7399.jpg
+IAA_01180,M6548.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6548.jpg
+IAA_01181,L 1262.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1262.jpg
+IAA_01182,Jackfruit989.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit989.jpg
+IAA_01183,M3069.jpg,Mango,Anthracnose,Mango\Anthracnose\M3069.jpg
+IAA_01184,L4072.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L4072.jpg
+IAA_01185,M6377.jpg,Mango,Anthracnose,Mango\Anthracnose\M6377.jpg
+IAA_01186,L 3524.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3524.jpg
+IAA_01187,M6401.jpg,Mango,Healthy,Mango\Healthy\M6401.jpg
+IAA_01188,Jackfruit116.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit116.jpg
+IAA_01189,Jackfruit1019.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1019.jpg
+IAA_01190,M6383.jpg,Mango,Anthracnose,Mango\Anthracnose\M6383.jpg
+IAA_01191,L3950.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3950.jpg
+IAA_01192,M6760.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6760.jpg
+IAA_01193,L4047.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4047.jpg
+IAA_01194,L 2538.jpg,Lychee,Dieback,Lychee\Dieback\L 2538.jpg
+IAA_01195,M7179.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M7179.jpg
+IAA_01196,Jackfruit1877.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1877.jpg
+IAA_01197,Jackfruit1123.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1123.jpg
+IAA_01198,L 2803.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 2803.jpg
+IAA_01199,L3202.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L3202.jpg
+IAA_01200,L4408.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4408.jpg
+IAA_01201,M1529.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1529.jpg
+IAA_01202,L 3191.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 3191.jpg
+IAA_01203,M2132.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M2132.jpg
+IAA_01204,M1123.jpg,Mango,Fungal,Mango\Fungal\M1123.jpg
+IAA_01205,L 2008.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2008.jpg
+IAA_01206,Jackfruit1841.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1841.jpg
+IAA_01207,M6622.jpg,Mango,Anthracnose,Mango\Anthracnose\M6622.jpg
+IAA_01208,Jackfruit45.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit45.jpg
+IAA_01209,L3798.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3798.jpg
+IAA_01210,Jackfruit1920.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1920.jpg
+IAA_01211,M6495.jpg,Mango,Red_Rust,Mango\Red_Rust\M6495.jpg
+IAA_01212,M7307.jpg,Mango,Anthracnose,Mango\Anthracnose\M7307.jpg
+IAA_01213,L 1414.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1414.jpg
+IAA_01214,M5964.jpg,Mango,Anthracnose,Mango\Anthracnose\M5964.jpg
+IAA_01215,M7295.jpg,Mango,Anthracnose,Mango\Anthracnose\M7295.jpg
+IAA_01216,M6902.jpg,Mango,Anthracnose,Mango\Anthracnose\M6902.jpg
+IAA_01217,M4233.jpg,Mango,Fungal,Mango\Fungal\M4233.jpg
+IAA_01218,M3192.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M3192.jpg
+IAA_01219,L 2943.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2943.jpg
+IAA_01220,Jackfruit1706.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1706.jpg
+IAA_01221,M473.jpg,Mango,Anthracnose,Mango\Anthracnose\M473.jpg
+IAA_01222,Jackfruit1844.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1844.jpg
+IAA_01223,M2345.jpg,Mango,Anthracnose,Mango\Anthracnose\M2345.jpg
+IAA_01224,M 7882.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M 7882.jpg
+IAA_01225,M395.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M395.jpg
+IAA_01226,L4546.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4546.jpg
+IAA_01227,Jackfruit1520.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1520.jpg
+IAA_01228,M6648.jpg,Mango,Anthracnose,Mango\Anthracnose\M6648.jpg
+IAA_01229,M1648.jpg,Mango,Anthracnose,Mango\Anthracnose\M1648.jpg
+IAA_01230,L 1729.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1729.jpg
+IAA_01231,L 2737.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2737.jpg
+IAA_01232,L3514.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L3514.jpg
+IAA_01233,M118.jpg,Mango,Anthracnose,Mango\Anthracnose\M118.jpg
+IAA_01234,L 1679.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1679.jpg
+IAA_01235,L3439.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3439.jpg
+IAA_01236,L3689.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3689.jpg
+IAA_01237,L 1339.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1339.jpg
+IAA_01238,Jackfruit1961.jpg,Jackfruits,Leaf_Roller_Caterpillar,Jackfruits\Leaf_Roller_Caterpillar\Jackfruit1961.jpg
+IAA_01239,L 429.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 429.jpg
+IAA_01240,IMG20260608091016.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091016.jpg
+IAA_01241,M 7794.jpg,Mango,Healthy,Mango\Healthy\M 7794.jpg
+IAA_01242,M 7668.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7668.jpg
+IAA_01243,M5550.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5550.jpg
+IAA_01244,M3171.jpg,Mango,Healthy,Mango\Healthy\M3171.jpg
+IAA_01245,L4484.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4484.jpg
+IAA_01246,M5414.jpg,Mango,Anthracnose,Mango\Anthracnose\M5414.jpg
+IAA_01247,L5303.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L5303.jpg
+IAA_01248,Jackfruit1360.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1360.jpg
+IAA_01249,M4231.jpg,Mango,Fungal,Mango\Fungal\M4231.jpg
+IAA_01250,L 3660.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3660.jpg
+IAA_01251,M6411.jpg,Mango,Anthracnose,Mango\Anthracnose\M6411.jpg
+IAA_01252,M4239.jpg,Mango,Anthracnose,Mango\Anthracnose\M4239.jpg
+IAA_01253,L 3626.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 3626.jpg
+IAA_01254,L3966.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3966.jpg
+IAA_01255,L4469.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4469.jpg
+IAA_01256,M2164.jpg,Mango,Anthracnose,Mango\Anthracnose\M2164.jpg
+IAA_01257,M622.jpg,Mango,Anthracnose,Mango\Anthracnose\M622.jpg
+IAA_01258,M2360.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M2360.jpg
+IAA_01259,L 2467.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2467.jpg
+IAA_01260,M6803.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6803.jpg
+IAA_01261,L4366.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4366.jpg
+IAA_01262,L 110.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 110.jpg
+IAA_01263,L 1799.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1799.jpg
+IAA_01264,L4505.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4505.jpg
+IAA_01265,Jackfruit1757.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1757.jpg
+IAA_01266,Jackfruit672.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit672.jpg
+IAA_01267,M6558.jpg,Mango,Healthy,Mango\Healthy\M6558.jpg
+IAA_01268,Jackfruit1737.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1737.jpg
+IAA_01269,Jackfruit1652.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1652.jpg
+IAA_01270,Jackfruit1697.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1697.jpg
+IAA_01271,L4498.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4498.jpg
+IAA_01272,M6511.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6511.jpg
+IAA_01273,M35.jpg,Mango,Anthracnose,Mango\Anthracnose\M35.jpg
+IAA_01274,M1999.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1999.jpg
+IAA_01275,L 3667.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3667.jpg
+IAA_01276,Jackfruit262.jpg,Jackfruits,Dried_Leaf,Jackfruits\Dried_Leaf\Jackfruit262.jpg
+IAA_01277,L 1683.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1683.jpg
+IAA_01278,M4249.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4249.jpg
+IAA_01279,M2354.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M2354.jpg
+IAA_01280,Jackfruit191.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit191.jpg
+IAA_01281,Jackfruit137.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit137.jpg
+IAA_01282,M2459.jpg,Mango,Dieback,Mango\Dieback\M2459.jpg
+IAA_01283,L 817.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 817.jpg
+IAA_01284,M5842.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5842.jpg
+IAA_01285,M 7896.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M 7896.jpg
+IAA_01286,L4319.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4319.jpg
+IAA_01287,M5028.jpg,Mango,Healthy,Mango\Healthy\M5028.jpg
+IAA_01288,L3111.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3111.jpg
+IAA_01289,Jackfruit333.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit333.jpg
+IAA_01290,L 523.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 523.jpg
+IAA_01291,L 1977.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1977.jpg
+IAA_01292,L 2127.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2127.jpg
+IAA_01293,L 3587.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3587.jpg
+IAA_01294,M6687.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6687.jpg
+IAA_01295,L 1427.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1427.jpg
+IAA_01296,Jackfruit1653.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1653.jpg
+IAA_01297,M4412.jpg,Mango,Anthracnose,Mango\Anthracnose\M4412.jpg
+IAA_01298,L 100.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L 100.jpg
+IAA_01299,M5544.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5544.jpg
+IAA_01300,L3251.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3251.jpg
+IAA_01301,Jackfruit1084.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1084.jpg
+IAA_01302,Jackfruit1803.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1803.jpg
+IAA_01303,M459.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M459.jpg
+IAA_01304,L 2933.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2933.jpg
+IAA_01305,L 1567.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 1567.jpg
+IAA_01306,M7221.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M7221.jpg
+IAA_01307,Jackfruit996.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit996.jpg
+IAA_01308,L4043.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4043.jpg
+IAA_01309,IMG20260608091507.jpg,Mango,Dieback,Mango\Dieback\IMG20260608091507.jpg
+IAA_01310,M 7803.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7803.jpg
+IAA_01311,L 2009.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2009.jpg
+IAA_01312,L4497.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4497.jpg
+IAA_01313,M6604.jpg,Mango,Anthracnose,Mango\Anthracnose\M6604.jpg
+IAA_01314,Jackfruit1102.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1102.jpg
+IAA_01315,Jackfruit803.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit803.jpg
+IAA_01316,Jackfruit177.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit177.jpg
+IAA_01317,L4584.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4584.jpg
+IAA_01318,M4505.jpg,Mango,Anthracnose,Mango\Anthracnose\M4505.jpg
+IAA_01319,M5366.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5366.jpg
+IAA_01320,L 2357.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2357.jpg
+IAA_01321,M2650.jpg,Mango,Healthy,Mango\Healthy\M2650.jpg
+IAA_01322,M2439.jpg,Mango,Mite_Infestation,Mango\Mite_Infestation\M2439.jpg
+IAA_01323,L3436.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3436.jpg
+IAA_01324,L4130.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4130.jpg
+IAA_01325,Jackfruit2002.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit2002.jpg
+IAA_01326,L 11.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 11.jpg
+IAA_01327,M5810.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5810.jpg
+IAA_01328,Jackfruit1640.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1640.jpg
+IAA_01329,Jackfruit1923.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1923.jpg
+IAA_01330,M 7864.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7864.jpg
+IAA_01331,L3299.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3299.jpg
+IAA_01332,L3554.jpg,Lychee,Dieback,Lychee\Dieback\L3554.jpg
+IAA_01333,L 1718.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1718.jpg
+IAA_01334,L4824.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4824.jpg
+IAA_01335,M6293.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6293.jpg
+IAA_01336,L 1045.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1045.jpg
+IAA_01337,M6268.jpg,Mango,Anthracnose,Mango\Anthracnose\M6268.jpg
+IAA_01338,M7069.jpg,Mango,Anthracnose,Mango\Anthracnose\M7069.jpg
+IAA_01339,M1012.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1012.jpg
+IAA_01340,M1839.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M1839.jpg
+IAA_01341,L 1633.jpg,Lychee,Dieback,Lychee\Dieback\L 1633.jpg
+IAA_01342,Jackfruit750.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit750.jpg
+IAA_01343,Jackfruit1814.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1814.jpg
+IAA_01344,M6024.jpg,Mango,Anthracnose,Mango\Anthracnose\M6024.jpg
+IAA_01345,M1080.jpg,Mango,Anthracnose,Mango\Anthracnose\M1080.jpg
+IAA_01346,M669.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M669.jpg
+IAA_01347,Jackfruit1647.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1647.jpg
+IAA_01348,Jackfruit1828.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1828.jpg
+IAA_01349,L 2015.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2015.jpg
+IAA_01350,Jackfruit1319.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1319.jpg
+IAA_01351,L3543.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L3543.jpg
+IAA_01352,M7163.jpg,Mango,Anthracnose,Mango\Anthracnose\M7163.jpg
+IAA_01353,M5194.jpg,Mango,Healthy,Mango\Healthy\M5194.jpg
+IAA_01354,L 1722.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1722.jpg
+IAA_01355,IMG20260608084433.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608084433.jpg
+IAA_01356,Jackfruit661.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit661.jpg
+IAA_01357,L 1764.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1764.jpg
+IAA_01358,L3270.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3270.jpg
+IAA_01359,M4361.jpg,Mango,Anthracnose,Mango\Anthracnose\M4361.jpg
+IAA_01360,M5322.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5322.jpg
+IAA_01361,M7164.jpg,Mango,Anthracnose,Mango\Anthracnose\M7164.jpg
+IAA_01362,L 1437.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1437.jpg
+IAA_01363,M5722.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5722.jpg
+IAA_01364,L 342.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 342.jpg
+IAA_01365,Jackfruit1060.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1060.jpg
+IAA_01366,M5124.jpg,Mango,Anthracnose,Mango\Anthracnose\M5124.jpg
+IAA_01367,M5784.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5784.jpg
+IAA_01368,M6647.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6647.jpg
+IAA_01369,L 1067.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1067.jpg
+IAA_01370,L 3478.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3478.jpg
+IAA_01371,L5180.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L5180.jpg
+IAA_01372,M758.jpg,Mango,Anthracnose,Mango\Anthracnose\M758.jpg
+IAA_01373,M6620.jpg,Mango,Anthracnose,Mango\Anthracnose\M6620.jpg
+IAA_01374,M5092.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5092.jpg
+IAA_01375,M1890.jpg,Mango,Anthracnose,Mango\Anthracnose\M1890.jpg
+IAA_01376,L4783.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4783.jpg
+IAA_01377,L4183.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L4183.jpg
+IAA_01378,M2.jpg,Mango,Anthracnose,Mango\Anthracnose\M2.jpg
+IAA_01379,M6166.jpg,Mango,Anthracnose,Mango\Anthracnose\M6166.jpg
+IAA_01380,L 811.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 811.jpg
+IAA_01381,L4637.jpg,Lychee,Dieback,Lychee\Dieback\L4637.jpg
+IAA_01382,L 3570.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3570.jpg
+IAA_01383,M 7820.jpg,Mango,Red_Rust,Mango\Red_Rust\M 7820.jpg
+IAA_01384,M5254.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5254.jpg
+IAA_01385,M5042.jpg,Mango,Anthracnose,Mango\Anthracnose\M5042.jpg
+IAA_01386,L3593.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3593.jpg
+IAA_01387,Jackfruit875.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit875.jpg
+IAA_01388,L 2478.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2478.jpg
+IAA_01389,M252.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M252.jpg
+IAA_01390,M2520.jpg,Mango,Anthracnose,Mango\Anthracnose\M2520.jpg
+IAA_01391,L4163.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4163.jpg
+IAA_01392,Jackfruit1213.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1213.jpg
+IAA_01393,L3133.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3133.jpg
+IAA_01394,M6859.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M6859.jpg
+IAA_01395,L 598.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 598.jpg
+IAA_01396,Jackfruit1902.jpg,Jackfruits,Powdery_Mildew,Jackfruits\Powdery_Mildew\Jackfruit1902.jpg
+IAA_01397,Jackfruit167.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit167.jpg
+IAA_01398,L3257.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3257.jpg
+IAA_01399,L3909.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3909.jpg
+IAA_01400,L 57.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L 57.jpg
+IAA_01401,L 2407.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2407.jpg
+IAA_01402,Jackfruit36.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit36.jpg
+IAA_01403,M4240.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4240.jpg
+IAA_01404,M4293.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4293.jpg
+IAA_01405,L4324.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4324.jpg
+IAA_01406,L 1631.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1631.jpg
+IAA_01407,L 425.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 425.jpg
+IAA_01408,M1739.jpg,Mango,Anthracnose,Mango\Anthracnose\M1739.jpg
+IAA_01409,IMG20260608092148.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608092148.jpg
+IAA_01410,Jackfruit1090.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1090.jpg
+IAA_01411,L 1520.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 1520.jpg
+IAA_01412,M4313.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4313.jpg
+IAA_01413,Jackfruit1633.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1633.jpg
+IAA_01414,M5822.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5822.jpg
+IAA_01415,M1168.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1168.jpg
+IAA_01416,Jackfruit2008.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit2008.jpg
+IAA_01417,L4384.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4384.jpg
+IAA_01418,M6105.jpg,Mango,Anthracnose,Mango\Anthracnose\M6105.jpg
+IAA_01419,L4045.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4045.jpg
+IAA_01420,M6753.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6753.jpg
+IAA_01421,Jackfruit1984.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1984.jpg
+IAA_01422,M2361.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M2361.jpg
+IAA_01423,M539.jpg,Mango,Fungal,Mango\Fungal\M539.jpg
+IAA_01424,Jackfruit1639.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1639.jpg
+IAA_01425,Jackfruit1478.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1478.jpg
+IAA_01426,M6008.jpg,Mango,Anthracnose,Mango\Anthracnose\M6008.jpg
+IAA_01427,M5225.jpg,Mango,Anthracnose,Mango\Anthracnose\M5225.jpg
+IAA_01428,L 3474.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3474.jpg
+IAA_01429,Jackfruit58.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit58.jpg
+IAA_01430,M4991.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4991.jpg
+IAA_01431,L 1125.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1125.jpg
+IAA_01432,L4593.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4593.jpg
+IAA_01433,M2247.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M2247.jpg
+IAA_01434,M935.jpg,Mango,Anthracnose,Mango\Anthracnose\M935.jpg
+IAA_01435,M131.jpg,Mango,Anthracnose,Mango\Anthracnose\M131.jpg
+IAA_01436,L 2257.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2257.jpg
+IAA_01437,L 2088.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2088.jpg
+IAA_01438,L 1586.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1586.jpg
+IAA_01439,Jackfruit817.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit817.jpg
+IAA_01440,L4215.jpg,Lychee,Dieback,Lychee\Dieback\L4215.jpg
+IAA_01441,Jackfruit1709.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1709.jpg
+IAA_01442,Jackfruit699.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit699.jpg
+IAA_01443,L 1376.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1376.jpg
+IAA_01444,Jackfruit59.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit59.jpg
+IAA_01445,L 2470.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2470.jpg
+IAA_01446,L4154.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4154.jpg
+IAA_01447,M6481.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6481.jpg
+IAA_01448,Jackfruit642.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit642.jpg
+IAA_01449,L4075.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4075.jpg
+IAA_01450,L3034.jpg,Lychee,Dieback,Lychee\Dieback\L3034.jpg
+IAA_01451,L 3443.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3443.jpg
+IAA_01452,L3385.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3385.jpg
+IAA_01453,M6064.jpg,Mango,Anthracnose,Mango\Anthracnose\M6064.jpg
+IAA_01454,Jackfruit492.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit492.jpg
+IAA_01455,M 7836.jpg,Mango,Dieback,Mango\Dieback\M 7836.jpg
+IAA_01456,M323.jpg,Mango,Anthracnose,Mango\Anthracnose\M323.jpg
+IAA_01457,L 3202.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3202.jpg
+IAA_01458,M6581.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6581.jpg
+IAA_01459,L 1042.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1042.jpg
+IAA_01460,Jackfruit840.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit840.jpg
+IAA_01461,L3527.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L3527.jpg
+IAA_01462,L 520.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 520.jpg
+IAA_01463,M4938.jpg,Mango,Anthracnose,Mango\Anthracnose\M4938.jpg
+IAA_01464,L 882.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 882.jpg
+IAA_01465,L 3092.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3092.jpg
+IAA_01466,M1147.jpg,Mango,Fungal,Mango\Fungal\M1147.jpg
+IAA_01467,L3320.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3320.jpg
+IAA_01468,M1189.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1189.jpg
+IAA_01469,Jackfruit1164.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1164.jpg
+IAA_01470,Jackfruit1462.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1462.jpg
+IAA_01471,M1899.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1899.jpg
+IAA_01472,M2233.jpg,Mango,Anthracnose,Mango\Anthracnose\M2233.jpg
+IAA_01473,IMG20260608091113.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091113.jpg
+IAA_01474,L4613.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4613.jpg
+IAA_01475,L 792.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 792.jpg
+IAA_01476,M4258.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M4258.jpg
+IAA_01477,Jackfruit1592.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1592.jpg
+IAA_01478,M7260.jpg,Mango,Anthracnose,Mango\Anthracnose\M7260.jpg
+IAA_01479,L 2760.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2760.jpg
+IAA_01480,IMG20260608091659.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091659.jpg
+IAA_01481,M5012.jpg,Mango,Healthy,Mango\Healthy\M5012.jpg
+IAA_01482,L 3648.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3648.jpg
+IAA_01483,Jackfruit788.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit788.jpg
+IAA_01484,Jackfruit1982.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1982.jpg
+IAA_01485,L3643.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L3643.jpg
+IAA_01486,M6403.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6403.jpg
+IAA_01487,M6627.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6627.jpg
+IAA_01488,M4259.jpg,Mango,Healthy,Mango\Healthy\M4259.jpg
+IAA_01489,M4817.jpg,Mango,Healthy,Mango\Healthy\M4817.jpg
+IAA_01490,L4250.jpg,Lychee,Dieback,Lychee\Dieback\L4250.jpg
+IAA_01491,M6827.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6827.jpg
+IAA_01492,L 3415.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 3415.jpg
+IAA_01493,L4545.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4545.jpg
+IAA_01494,Jackfruit1699.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1699.jpg
+IAA_01495,M464.jpg,Mango,Anthracnose,Mango\Anthracnose\M464.jpg
+IAA_01496,M1063.jpg,Mango,Anthracnose,Mango\Anthracnose\M1063.jpg
+IAA_01497,Jackfruit379.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit379.jpg
+IAA_01498,L 2337.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 2337.jpg
+IAA_01499,M1834.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M1834.jpg
+IAA_01500,L3246.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3246.jpg
+IAA_01501,L 2301.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2301.jpg
+IAA_01502,M5351.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5351.jpg
+IAA_01503,L 1737.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1737.jpg
+IAA_01504,M6411.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6411.jpg
+IAA_01505,M897.jpg,Mango,Healthy,Mango\Healthy\M897.jpg
+IAA_01506,L 2733.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2733.jpg
+IAA_01507,M2802.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M2802.jpg
+IAA_01508,Jackfruit577.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit577.jpg
+IAA_01509,L 25.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 25.jpg
+IAA_01510,M713.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M713.jpg
+IAA_01511,Jackfruit1460.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1460.jpg
+IAA_01512,Jackfruit382.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit382.jpg
+IAA_01513,M5623.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5623.jpg
+IAA_01514,Jackfruit1820.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1820.jpg
+IAA_01515,M 7699.jpg,Mango,Red_Rust,Mango\Red_Rust\M 7699.jpg
+IAA_01516,M7461.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M7461.jpg
+IAA_01517,Jackfruit1340.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1340.jpg
+IAA_01518,Jackfruit112.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit112.jpg
+IAA_01519,L3435.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3435.jpg
+IAA_01520,L3015.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3015.jpg
+IAA_01521,M1562.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1562.jpg
+IAA_01522,L 294.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 294.jpg
+IAA_01523,M1945.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1945.jpg
+IAA_01524,M687.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M687.jpg
+IAA_01525,L 3165.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3165.jpg
+IAA_01526,M793.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M793.jpg
+IAA_01527,L 1826.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1826.jpg
+IAA_01528,M5844.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5844.jpg
+IAA_01529,M1132.jpg,Mango,Anthracnose,Mango\Anthracnose\M1132.jpg
+IAA_01530,M7073.jpg,Mango,Anthracnose,Mango\Anthracnose\M7073.jpg
+IAA_01531,M 7656.jpg,Mango,Dieback,Mango\Dieback\M 7656.jpg
+IAA_01532,M690.jpg,Mango,Healthy,Mango\Healthy\M690.jpg
+IAA_01533,M2200.jpg,Mango,Healthy,Mango\Healthy\M2200.jpg
+IAA_01534,M4374.jpg,Mango,Anthracnose,Mango\Anthracnose\M4374.jpg
+IAA_01535,M5955.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5955.jpg
+IAA_01536,L 1151.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 1151.jpg
+IAA_01537,Jackfruit1448.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1448.jpg
+IAA_01538,L 362.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 362.jpg
+IAA_01539,M4370.jpg,Mango,Anthracnose,Mango\Anthracnose\M4370.jpg
+IAA_01540,L4071.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L4071.jpg
+IAA_01541,M199.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M199.jpg
+IAA_01542,L 1772.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1772.jpg
+IAA_01543,L 1545.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1545.jpg
+IAA_01544,Jackfruit1064.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1064.jpg
+IAA_01545,M7127.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M7127.jpg
+IAA_01546,M6859.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6859.jpg
+IAA_01547,L4778.jpg,Lychee,Dieback,Lychee\Dieback\L4778.jpg
+IAA_01548,M6671.jpg,Mango,Anthracnose,Mango\Anthracnose\M6671.jpg
+IAA_01549,M6959.jpg,Mango,Anthracnose,Mango\Anthracnose\M6959.jpg
+IAA_01550,M6822.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6822.jpg
+IAA_01551,Jackfruit813.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit813.jpg
+IAA_01552,M4323.jpg,Mango,Fungal,Mango\Fungal\M4323.jpg
+IAA_01553,M2237.jpg,Mango,Dieback,Mango\Dieback\M2237.jpg
+IAA_01554,L 2077.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2077.jpg
+IAA_01555,M4789.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4789.jpg
+IAA_01556,M1082.jpg,Mango,Anthracnose,Mango\Anthracnose\M1082.jpg
+IAA_01557,Jackfruit125.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit125.jpg
+IAA_01558,Jackfruit1479.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1479.jpg
+IAA_01559,Jackfruit1912.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1912.jpg
+IAA_01560,IMG20260608084651.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608084651.jpg
+IAA_01561,Jackfruit786.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit786.jpg
+IAA_01562,M4403.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M4403.jpg
+IAA_01563,M 7613.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7613.jpg
+IAA_01564,M6756.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6756.jpg
+IAA_01565,Jackfruit398.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit398.jpg
+IAA_01566,L4035.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L4035.jpg
+IAA_01567,M825.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M825.jpg
+IAA_01568,L4389.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4389.jpg
+IAA_01569,L 2010.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2010.jpg
+IAA_01570,Jackfruit1725.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1725.jpg
+IAA_01571,M4376.jpg,Mango,Anthracnose,Mango\Anthracnose\M4376.jpg
+IAA_01572,L 2243.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2243.jpg
+IAA_01573,M5881.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5881.jpg
+IAA_01574,L 1589.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1589.jpg
+IAA_01575,M60.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M60.jpg
+IAA_01576,L 1482.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1482.jpg
+IAA_01577,Jackfruit269.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit269.jpg
+IAA_01578,M6751.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6751.jpg
+IAA_01579,Jackfruit1896.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1896.jpg
+IAA_01580,M6371.jpg,Mango,Anthracnose,Mango\Anthracnose\M6371.jpg
+IAA_01581,M1713 - Copy.jpg,Mango,Dieback,Mango\Dieback\M1713 - Copy.jpg
+IAA_01582,Jackfruit1010.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1010.jpg
+IAA_01583,L3832.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L3832.jpg
+IAA_01584,L 1374.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1374.jpg
+IAA_01585,M3131.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M3131.jpg
+IAA_01586,M2044.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M2044.jpg
+IAA_01587,L 2748.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2748.jpg
+IAA_01588,L3908.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L3908.jpg
+IAA_01589,L 2232.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2232.jpg
+IAA_01590,IMG20260608092357.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608092357.jpg
+IAA_01591,M1571.jpg,Mango,Anthracnose,Mango\Anthracnose\M1571.jpg
+IAA_01592,Jackfruit980.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit980.jpg
+IAA_01593,M1090.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1090.jpg
+IAA_01594,IMG20260608084432.jpg,Mango,Red_Rust,Mango\Red_Rust\IMG20260608084432.jpg
+IAA_01595,Jackfruit682.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit682.jpg
+IAA_01596,L 607.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 607.jpg
+IAA_01597,M 7868.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7868.jpg
+IAA_01598,L 3061.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3061.jpg
+IAA_01599,M 7928.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M 7928.jpg
+IAA_01600,L 1983.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 1983.jpg
+IAA_01601,M 7781.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M 7781.jpg
+IAA_01602,Jackfruit556.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit556.jpg
+IAA_01603,M6227.jpg,Mango,Anthracnose,Mango\Anthracnose\M6227.jpg
+IAA_01604,M6309.jpg,Mango,Anthracnose,Mango\Anthracnose\M6309.jpg
+IAA_01605,L4208.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L4208.jpg
+IAA_01606,Jackfruit1059.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1059.jpg
+IAA_01607,L 1465.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1465.jpg
+IAA_01608,M4232.jpg,Mango,Healthy,Mango\Healthy\M4232.jpg
+IAA_01609,L 61.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 61.jpg
+IAA_01610,Jackfruit441.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit441.jpg
+IAA_01611,L 278.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 278.jpg
+IAA_01612,Jackfruit578.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit578.jpg
+IAA_01613,Jackfruit579.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit579.jpg
+IAA_01614,M697.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M697.jpg
+IAA_01615,Jackfruit777.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit777.jpg
+IAA_01616,Jackfruit1383.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit1383.jpg
+IAA_01617,M6385.jpg,Mango,Anthracnose,Mango\Anthracnose\M6385.jpg
+IAA_01618,Jackfruit349.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit349.jpg
+IAA_01619,M618.jpg,Mango,Fungal,Mango\Fungal\M618.jpg
+IAA_01620,L 76.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L 76.jpg
+IAA_01621,Jackfruit1514.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1514.jpg
+IAA_01622,M7096.jpg,Mango,Dieback,Mango\Dieback\M7096.jpg
+IAA_01623,M2378.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M2378.jpg
+IAA_01624,M7222.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M7222.jpg
+IAA_01625,M6893.jpg,Mango,Anthracnose,Mango\Anthracnose\M6893.jpg
+IAA_01626,M2187.jpg,Mango,Dieback,Mango\Dieback\M2187.jpg
+IAA_01627,Jackfruit490.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit490.jpg
+IAA_01628,M6747.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6747.jpg
+IAA_01629,L 188.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 188.jpg
+IAA_01630,M530.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M530.jpg
+IAA_01631,Jackfruit1331.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1331.jpg
+IAA_01632,L 1336.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1336.jpg
+IAA_01633,Jackfruit1281.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1281.jpg
+IAA_01634,Jackfruit1155.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1155.jpg
+IAA_01635,L 1452.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1452.jpg
+IAA_01636,M 7981.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M 7981.jpg
+IAA_01637,L 2295.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2295.jpg
+IAA_01638,M6349.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6349.jpg
+IAA_01639,M5516.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5516.jpg
+IAA_01640,M6994.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6994.jpg
+IAA_01641,M4250.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4250.jpg
+IAA_01642,M3024.jpg,Mango,Healthy,Mango\Healthy\M3024.jpg
+IAA_01643,M1656.jpg,Mango,Anthracnose,Mango\Anthracnose\M1656.jpg
+IAA_01644,M5273.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5273.jpg
+IAA_01645,Jackfruit1736.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1736.jpg
+IAA_01646,M2720.jpg,Mango,Healthy,Mango\Healthy\M2720.jpg
+IAA_01647,M6788.jpg,Mango,Anthracnose,Mango\Anthracnose\M6788.jpg
+IAA_01648,M6652.jpg,Mango,Anthracnose,Mango\Anthracnose\M6652.jpg
+IAA_01649,M73.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M73.jpg
+IAA_01650,M6047.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6047.jpg
+IAA_01651,M6671.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6671.jpg
+IAA_01652,L4674.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4674.jpg
+IAA_01653,M1163.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1163.jpg
+IAA_01654,M4650.jpg,Mango,Anthracnose,Mango\Anthracnose\M4650.jpg
+IAA_01655,M3214.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M3214.jpg
+IAA_01656,Jackfruit1674.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1674.jpg
+IAA_01657,L 230.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 230.jpg
+IAA_01658,M2828.jpg,Mango,Dieback,Mango\Dieback\M2828.jpg
+IAA_01659,M5103.jpg,Mango,Healthy,Mango\Healthy\M5103.jpg
+IAA_01660,L 1474.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1474.jpg
+IAA_01661,M4270.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4270.jpg
+IAA_01662,M5867.jpg,Mango,Anthracnose,Mango\Anthracnose\M5867.jpg
+IAA_01663,L3510.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L3510.jpg
+IAA_01664,L 2453.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2453.jpg
+IAA_01665,L4332.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4332.jpg
+IAA_01666,M4774.jpg,Mango,Anthracnose,Mango\Anthracnose\M4774.jpg
+IAA_01667,M995.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M995.jpg
+IAA_01668,M6633.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6633.jpg
+IAA_01669,M 7955.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7955.jpg
+IAA_01670,M7465.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M7465.jpg
+IAA_01671,M6256.jpg,Mango,Anthracnose,Mango\Anthracnose\M6256.jpg
+IAA_01672,M4917.jpg,Mango,Healthy,Mango\Healthy\M4917.jpg
+IAA_01673,M4257.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M4257.jpg
+IAA_01674,M5828.jpg,Mango,Healthy,Mango\Healthy\M5828.jpg
+IAA_01675,M6372.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6372.jpg
+IAA_01676,M7039.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M7039.jpg
+IAA_01677,M6421.jpg,Mango,Red_Rust,Mango\Red_Rust\M6421.jpg
+IAA_01678,M1186.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M1186.jpg
+IAA_01679,M6242.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6242.jpg
+IAA_01680,M4251.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4251.jpg
+IAA_01681,L3940.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3940.jpg
+IAA_01682,L 2351.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2351.jpg
+IAA_01683,L 1885.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1885.jpg
+IAA_01684,M7415.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M7415.jpg
+IAA_01685,L3509.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3509.jpg
+IAA_01686,L 489.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 489.jpg
+IAA_01687,L3631.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3631.jpg
+IAA_01688,M2325.jpg,Mango,Anthracnose,Mango\Anthracnose\M2325.jpg
+IAA_01689,M106.jpg,Mango,Anthracnose,Mango\Anthracnose\M106.jpg
+IAA_01690,M4649.jpg,Mango,Anthracnose,Mango\Anthracnose\M4649.jpg
+IAA_01691,L 1001.jpg,Lychee,Dieback,Lychee\Dieback\L 1001.jpg
+IAA_01692,L 2286.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L 2286.jpg
+IAA_01693,L 1706.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 1706.jpg
+IAA_01694,M6297.jpg,Mango,Anthracnose,Mango\Anthracnose\M6297.jpg
+IAA_01695,M5485.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5485.jpg
+IAA_01696,L 1906.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1906.jpg
+IAA_01697,M789.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M789.jpg
+IAA_01698,M4284.jpg,Mango,Dieback,Mango\Dieback\M4284.jpg
+IAA_01699,L 2013.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2013.jpg
+IAA_01700,Jackfruit847.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit847.jpg
+IAA_01701,L 1646.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1646.jpg
+IAA_01702,L 133.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 133.jpg
+IAA_01703,M4494.jpg,Mango,Anthracnose,Mango\Anthracnose\M4494.jpg
+IAA_01704,L 1900.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1900.jpg
+IAA_01705,L 2857.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2857.jpg
+IAA_01706,M6562.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6562.jpg
+IAA_01707,M2701.jpg,Mango,Healthy,Mango\Healthy\M2701.jpg
+IAA_01708,L 1288.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1288.jpg
+IAA_01709,M6178.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6178.jpg
+IAA_01710,L3019.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3019.jpg
+IAA_01711,Jackfruit1468.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1468.jpg
+IAA_01712,Jackfruit761.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit761.jpg
+IAA_01713,L3861.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3861.jpg
+IAA_01714,L 2663.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2663.jpg
+IAA_01715,Jackfruit743.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit743.jpg
+IAA_01716,L 1148.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1148.jpg
+IAA_01717,M5981.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5981.jpg
+IAA_01718,M6266.jpg,Mango,Anthracnose,Mango\Anthracnose\M6266.jpg
+IAA_01719,L4334.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L4334.jpg
+IAA_01720,L 511.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 511.jpg
+IAA_01721,M4329.jpg,Mango,Powdery_Mildew,Mango\Powdery_Mildew\M4329.jpg
+IAA_01722,L 3230.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3230.jpg
+IAA_01723,L4032.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L4032.jpg
+IAA_01724,M2560.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M2560.jpg
+IAA_01725,L3652.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3652.jpg
+IAA_01726,L3598.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L3598.jpg
+IAA_01727,Jackfruit381.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit381.jpg
+IAA_01728,L3870.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L3870.jpg
+IAA_01729,M6497.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6497.jpg
+IAA_01730,Jackfruit1124.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1124.jpg
+IAA_01731,L4460.jpg,Lychee,Dieback,Lychee\Dieback\L4460.jpg
+IAA_01732,L3805.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3805.jpg
+IAA_01733,L4942.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4942.jpg
+IAA_01734,L4395.jpg,Lychee,Leaf_Curl&Sooty_Mold,Lychee\Leaf_Curl&Sooty_Mold\L4395.jpg
+IAA_01735,L 1047.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1047.jpg
+IAA_01736,Jackfruit1140.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit1140.jpg
+IAA_01737,Jackfruit250.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit250.jpg
+IAA_01738,L4376.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L4376.jpg
+IAA_01739,Jackfruit357.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit357.jpg
+IAA_01740,L 40.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 40.jpg
+IAA_01741,Jackfruit1421.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1421.jpg
+IAA_01742,M5698.jpg,Mango,Healthy,Mango\Healthy\M5698.jpg
+IAA_01743,Jackfruit489.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit489.jpg
+IAA_01744,Jackfruit354.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit354.jpg
+IAA_01745,Jackfruit1873.jpg,Jackfruits,Whitefly_Infestation,Jackfruits\Whitefly_Infestation\Jackfruit1873.jpg
+IAA_01746,M5386.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5386.jpg
+IAA_01747,Jackfruit1658.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1658.jpg
+IAA_01748,L 1745.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 1745.jpg
+IAA_01749,M 7816.jpg,Mango,Healthy,Mango\Healthy\M 7816.jpg
+IAA_01750,M6868.jpg,Mango,Anthracnose,Mango\Anthracnose\M6868.jpg
+IAA_01751,M5125.jpg,Mango,Anthracnose,Mango\Anthracnose\M5125.jpg
+IAA_01752,M5430.jpg,Mango,Healthy,Mango\Healthy\M5430.jpg
+IAA_01753,L4126.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4126.jpg
+IAA_01754,M7152.jpg,Mango,Anthracnose,Mango\Anthracnose\M7152.jpg
+IAA_01755,M6336.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6336.jpg
+IAA_01756,L3007.jpg,Lychee,Dieback,Lychee\Dieback\L3007.jpg
+IAA_01757,Jackfruit1346.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1346.jpg
+IAA_01758,Jackfruit611.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit611.jpg
+IAA_01759,M5072.jpg,Mango,Anthracnose,Mango\Anthracnose\M5072.jpg
+IAA_01760,L3021.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3021.jpg
+IAA_01761,L 2521.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2521.jpg
+IAA_01762,Jackfruit1800.jpg,Jackfruits,Scale_insect_infestation,Jackfruits\Scale_insect_infestation\Jackfruit1800.jpg
+IAA_01763,Jackfruit440.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit440.jpg
+IAA_01764,L 2985.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2985.jpg
+IAA_01765,Jackfruit1339.jpg,Jackfruits,Leaf_Distortion,Jackfruits\Leaf_Distortion\Jackfruit1339.jpg
+IAA_01766,L 2289.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2289.jpg
+IAA_01767,M2312.jpg,Mango,Anthracnose,Mango\Anthracnose\M2312.jpg
+IAA_01768,L 3688.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 3688.jpg
+IAA_01769,Jackfruit1645.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1645.jpg
+IAA_01770,L 1310.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 1310.jpg
+IAA_01771,M6378.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6378.jpg
+IAA_01772,Jackfruit573.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit573.jpg
+IAA_01773,M5495.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5495.jpg
+IAA_01774,L 1934.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1934.jpg
+IAA_01775,M2619.jpg,Mango,Anthracnose,Mango\Anthracnose\M2619.jpg
+IAA_01776,M42.jpg,Mango,Mango_Malformation,Mango\Mango_Malformation\M42.jpg
+IAA_01777,M5027.jpg,Mango,Healthy,Mango\Healthy\M5027.jpg
+IAA_01778,L 2174.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L 2174.jpg
+IAA_01779,IMG20260608091812.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\IMG20260608091812.jpg
+IAA_01780,L 337.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L 337.jpg
+IAA_01781,Jackfruit572.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit572.jpg
+IAA_01782,L 226.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 226.jpg
+IAA_01783,Jackfruit850.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit850.jpg
+IAA_01784,Jackfruit826.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit826.jpg
+IAA_01785,M5756.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5756.jpg
+IAA_01786,L 184.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 184.jpg
+IAA_01787,Jackfruit1576.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1576.jpg
+IAA_01788,L 981.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 981.jpg
+IAA_01789,M5025.jpg,Mango,Healthy,Mango\Healthy\M5025.jpg
+IAA_01790,M 7917.jpg,Mango,Anthracnose,Mango\Anthracnose\M 7917.jpg
+IAA_01791,L3244.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3244.jpg
+IAA_01792,IMG20260608090710.jpg,Mango,Dieback,Mango\Dieback\IMG20260608090710.jpg
+IAA_01793,L 1742.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1742.jpg
+IAA_01794,L 1941.jpg,Lychee,Red_Rust,Lychee\Red_Rust\L 1941.jpg
+IAA_01795,M1407.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M1407.jpg
+IAA_01796,M4576.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M4576.jpg
+IAA_01797,M2769.jpg,Mango,Anthracnose,Mango\Anthracnose\M2769.jpg
+IAA_01798,Jackfruit787.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit787.jpg
+IAA_01799,Jackfruit60.jpg,Jackfruits,Cercospora_Leaf_Spot,Jackfruits\Cercospora_Leaf_Spot\Jackfruit60.jpg
+IAA_01800,L4294.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L4294.jpg
+IAA_01801,L4461.jpg,Lychee,Dieback,Lychee\Dieback\L4461.jpg
+IAA_01802,M617.jpg,Mango,Fungal,Mango\Fungal\M617.jpg
+IAA_01803,M4445.jpg,Mango,Healthy,Mango\Healthy\M4445.jpg
+IAA_01804,M6818.jpg,Mango,Sooty_Mould,Mango\Sooty_Mould\M6818.jpg
+IAA_01805,M6772.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6772.jpg
+IAA_01806,Jackfruit1405.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1405.jpg
+IAA_01807,M6332.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6332.jpg
+IAA_01808,L 2046.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 2046.jpg
+IAA_01809,L 2921.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 2921.jpg
+IAA_01810,M6414.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M6414.jpg
+IAA_01811,L 3347.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3347.jpg
+IAA_01812,Jackfruit1456.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1456.jpg
+IAA_01813,Jackfruit643.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit643.jpg
+IAA_01814,Jackfruit1624.jpg,Jackfruits,Mealybug_infestation,Jackfruits\Mealybug_infestation\Jackfruit1624.jpg
+IAA_01815,L3409.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L3409.jpg
+IAA_01816,Jackfruit1239.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit1239.jpg
+IAA_01817,M4710.jpg,Mango,Anthracnose,Mango\Anthracnose\M4710.jpg
+IAA_01818,Jackfruit1999.jpg,Jackfruits,Leaf_Blight,Jackfruits\Leaf_Blight\Jackfruit1999.jpg
+IAA_01819,L4046.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L4046.jpg
+IAA_01820,Jackfruit1890.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit1890.jpg
+IAA_01821,L 921.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 921.jpg
+IAA_01822,M 7813.jpg,Mango,Healthy,Mango\Healthy\M 7813.jpg
+IAA_01823,M4228.jpg,Mango,Anthracnose,Mango\Anthracnose\M4228.jpg
+IAA_01824,M5681.jpg,Mango,Healthy,Mango\Healthy\M5681.jpg
+IAA_01825,L3957.jpg,Lychee,Leaf_Blight&Anthracnose,Lychee\Leaf_Blight&Anthracnose\L3957.jpg
+IAA_01826,M1066.jpg,Mango,Anthracnose,Mango\Anthracnose\M1066.jpg
+IAA_01827,M861.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M861.jpg
+IAA_01828,L 3463.jpg,Lychee,Healthy_Leaves,Lychee\Healthy_Leaves\L 3463.jpg
+IAA_01829,M2092.jpg,Mango,Red_Rust,Mango\Red_Rust\M2092.jpg
+IAA_01830,L 3348.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 3348.jpg
+IAA_01831,L 1519.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 1519.jpg
+IAA_01832,Jackfruit335.jpg,Jackfruits,Leaf_Chlorosis,Jackfruits\Leaf_Chlorosis\Jackfruit335.jpg
+IAA_01833,M2050.jpg,Mango,Red_Rust,Mango\Red_Rust\M2050.jpg
+IAA_01834,L 3163.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 3163.jpg
+IAA_01835,L 613.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 613.jpg
+IAA_01836,M5308.jpg,Mango,Healthy,Mango\Healthy\M5308.jpg
+IAA_01837,M2254.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M2254.jpg
+IAA_01838,L3911.jpg,Lychee,Dieback,Lychee\Dieback\L3911.jpg
+IAA_01839,M6909.jpg,Mango,Anthracnose,Mango\Anthracnose\M6909.jpg
+IAA_01840,L3665.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L3665.jpg
+IAA_01841,M6328.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M6328.jpg
+IAA_01842,L 1693.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1693.jpg
+IAA_01843,L 488.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 488.jpg
+IAA_01844,Jackfruit1857.jpg,Jackfruits,Leaf_Spot,Jackfruits\Leaf_Spot\Jackfruit1857.jpg
+IAA_01845,Jackfruit421.jpg,Jackfruits,Algal_Leaf_Spot,Jackfruits\Algal_Leaf_Spot\Jackfruit421.jpg
+IAA_01846,M3183.jpg,Mango,Anthracnose,Mango\Anthracnose\M3183.jpg
+IAA_01847,L4301.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4301.jpg
+IAA_01848,M5214.jpg,Mango,Anthracnose,Mango\Anthracnose\M5214.jpg
+IAA_01849,Jackfruit187.jpg,Jackfruits,Leaf_Spot&Senescence,Jackfruits\Leaf_Spot&Senescence\Jackfruit187.jpg
+IAA_01850,L 2951.jpg,Lychee,Leaf_Spot,Lychee\Leaf_Spot\L 2951.jpg
+IAA_01851,M4237.jpg,Mango,Anthracnose,Mango\Anthracnose\M4237.jpg
+IAA_01852,Jackfruit207.jpg,Jackfruits,Sooty_Mold,Jackfruits\Sooty_Mold\Jackfruit207.jpg
+IAA_01853,L4348.jpg,Lychee,Leaf_Blight,Lychee\Leaf_Blight\L4348.jpg
+IAA_01854,M6166.jpg,Mango,Dieback,Mango\Dieback\M6166.jpg
+IAA_01855,M426.jpg,Mango,Healthy,Mango\Healthy\M426.jpg
+IAA_01856,Jackfruit1707.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1707.jpg
+IAA_01857,L 2200.jpg,Lychee,Inspact_Damage,Lychee\Inspact_Damage\L 2200.jpg
+IAA_01858,M110.jpg,Mango,Anthracnose,Mango\Anthracnose\M110.jpg
+IAA_01859,M1428.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M1428.jpg
+IAA_01860,Jackfruit772.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit772.jpg
+IAA_01861,M5275.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5275.jpg
+IAA_01862,L 1318.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1318.jpg
+IAA_01863,M6033.jpg,Mango,Anthracnose,Mango\Anthracnose\M6033.jpg
+IAA_01864,M557.jpg,Mango,Bacterial_Leaf_Spot,Mango\Bacterial_Leaf_Spot\M557.jpg
+IAA_01865,Jackfruit1358.jpg,Jackfruits,Healthy_Leaf,Jackfruits\Healthy_Leaf\Jackfruit1358.jpg
+IAA_01866,M4929.jpg,Mango,Healthy,Mango\Healthy\M4929.jpg
+IAA_01867,Jackfruit1696.jpg,Jackfruits,Mechanical_Damage,Jackfruits\Mechanical_Damage\Jackfruit1696.jpg
+IAA_01868,M6874.jpg,Mango,Anthracnose,Mango\Anthracnose\M6874.jpg
+IAA_01869,L4432.jpg,Lychee,Anthracnose,Lychee\Anthracnose\L4432.jpg
+IAA_01870,Jackfruit174.jpg,Jackfruits,Insect_Damage,Jackfruits\Insect_Damage\Jackfruit174.jpg
+IAA_01871,M845.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M845.jpg
+IAA_01872,L3057.jpg,Lychee,Sooty_Mold,Lychee\Sooty_Mold\L3057.jpg
+IAA_01873,M5511.jpg,Mango,Insect_Damage,Mango\Insect_Damage\M5511.jpg
+IAA_01874,M6951.jpg,Mango,Anthracnose,Mango\Anthracnose\M6951.jpg
+IAA_01875,M5284.jpg,Mango,Anthracnose,Mango\Anthracnose\M5284.jpg
+IAA_01876,M5991.jpg,Mango,Anthracnose,Mango\Anthracnose\M5991.jpg
+IAA_01877,L 1590.jpg,Lychee,Leaf_Curl&Erinose_Mite,Lychee\Leaf_Curl&Erinose_Mite\L 1590.jpg
+IAA_01878,M594.jpg,Mango,Fungal,Mango\Fungal\M594.jpg
+IAA_01879,M6655'.jpg,Mango,Anthracnose,Mango\Anthracnose\M6655'.jpg

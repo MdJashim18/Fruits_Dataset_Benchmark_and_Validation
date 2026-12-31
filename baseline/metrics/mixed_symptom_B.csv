@@ -1,0 +1,8 @@
+relative_path,true,pred,ABC
+Mango\Anthracnose\M4733.jpg,Mango__Anthracnose,Mango__Insect_Damage,B
+Mango\Anthracnose\M1040.jpg,Mango__Anthracnose,Mango__Insect_Damage,B
+Mango\Anthracnose\M5448.jpg,Mango__Anthracnose,Mango__Insect_Damage,B
+Mango\Anthracnose\M6007.jpg,Mango__Anthracnose,Mango__Insect_Damage,B
+Mango\Insect_Damage\M4697.jpg,Mango__Insect_Damage,Mango__Anthracnose,B
+Mango\Insect_Damage\M2244.jpg,Mango__Insect_Damage,Mango__Anthracnose,B
+Mango\Insect_Damage\M4695.jpg,Mango__Insect_Damage,Mango__Anthracnose,B
